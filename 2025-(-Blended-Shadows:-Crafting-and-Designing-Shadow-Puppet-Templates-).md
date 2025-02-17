@@ -2,4 +2,8 @@ Behind every puppet is a story. When I was younger, I attended a captivating pup
 
 ## Bringing Characters to Life: From Script to Visual Storytelling
 
-very character in our production begins with the main script, crafted by our head scriptwriter (Tshari). This year’s script centers on the perspectives of our main characters, Kunti and Karna, as they embark on their journey to become archers. The story also offers glimpses into the princess’s perspective, adding depth to the narrative. Along the way, we are introducing potential new characters—some of whom may make it to the big screen, while others might be reserved for a future episode.
+Designing puppets requires extensive planning and refinement, just as every character in our production begins with a well-crafted script. Last semester, our focus was on developing concept art, but due to time constraints, we were unable to fully refine our puppets’ designs or properly test how they would appear on screen. Despite these challenges, we successfully brought our performance to the live stage.
+
+This year, we are expanding our efforts—not only ensuring that our puppets look visually compelling both on screen and off but also improving their quality and construction. By refining their design, movement, and overall presentation, we aim to create puppets that enhance the storytelling experience and build a stronger connection with the audience.
+
+At the same time, the script, written by our head scriptwriter, Tshari, continues to shape the foundation of our production. This year’s story follows Kunti and Karna on their journey to become archers, while also offering glimpses into the princess’s perspective. Along the way, new characters are being introduced, some of whom may appear on screen, while others may be reserved for future episodes. With both the visual and narrative elements evolving, our production continues to grow, exploring new ways to bring our characters to life.

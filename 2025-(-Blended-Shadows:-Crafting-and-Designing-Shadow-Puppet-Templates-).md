@@ -13,6 +13,5 @@ At the same time, the script, written by our head scriptwriter, Tshari, continue
 
 This semester, our puppets begin as concepts and ideas, shaped by the script and the characters needed for the production. After reviewing the storyline, we identify the potential characters that will appear and explore their visual and narrative roles.
 
-As part of the design process, we utilize AI tools like ChatGPT to assist in innovating and refining character designs based on existing artwork. Some of the newer characters, however, were created through prompt engineering, allowing for fresh and unique designs. These tools help streamline the creative process while ensuring that each puppet fits seamlessly into the world of the production.
-
+As part of the design process, we utilize AI tools like ChatGPT to assist in innovating and refining character designs based on existing artwork. Some of the newer characters, however, were created through prompt engineering, allowing for fresh and unique designs. 
 

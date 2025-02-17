@@ -15,3 +15,9 @@ This semester, our puppets begin as concepts and ideas, shaped by the script and
 
 As part of the design process, we utilize AI tools like ChatGPT to assist in innovating and refining character designs based on existing artwork. Some of the newer characters, however, were created through prompt engineering, allowing for fresh and unique designs. 
 
+After refining character designs with ChatGPT, Scenario AI is used to further enhance the artwork. Once the most suitable image is selected, it is saved and processed through a background remover.
+
+As part of the preparation process, the character's structure is modified by removing the arms to create space for ball joints, allowing for articulated movement. Once the background is removed, an online thresholding tool converts the image into a high-contrast black-and-white format.
+
+The finalized image is then imported into FireAlpaca for additional refinements. At this stage, the design is adjusted to ensure it is cuttable, durable, and detailed enough for laser cutting. 
+

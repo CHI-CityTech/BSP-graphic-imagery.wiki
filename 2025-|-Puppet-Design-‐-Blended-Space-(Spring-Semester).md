@@ -26,5 +26,7 @@ The finalized image is then imported into FireAlpaca for additional refinements.
 
 ### Nagikara
 
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/Nagikara%20(Human%20Form).png?raw=true)
+
 Nagakara, a divine messenger of the deity Ganesha, was once a kind-hearted girl named Kara who faced betrayal and death. Moved by her spirit, Ganesha resurrected her as a celestial dragon, tasking her with delivering messages and testing the hearts of others. Inspired by the Javanese legend of Baru Klinting, she challenges people to prove their kindness and embrace their destiny, guiding them toward their true path.
 

@@ -1,4 +1,4 @@
-## Blended Shadows: Crafting and Designing Shadow Puppet Templates
+## Crafting and Designing Shadow Puppet Templates
 
 Behind every puppet is a story. When I was younger, I attended a captivating puppet theater performance where skilled puppeteers and artists worked together to bring their characters to life through carefully crafted puppets and immersive backgrounds. In our blended shadow puppet research, the way puppets interact with people and other characters on the big screen plays a crucial role in storytelling. Last semester, time constraints limited our ability to fully develop our characters. This year, we are taking a more structured approach—planning, refining, and testing our digital puppets to ensure they effectively bring our story to life.
 

@@ -44,4 +44,5 @@ This virtual puppet is part of a new generation created using an AI-generated te
 
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/NagiKara%20(Dragon%20Form).png?raw=true)
 
+
 </div>

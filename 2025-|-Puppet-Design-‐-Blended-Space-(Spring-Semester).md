@@ -28,11 +28,17 @@ The finalized image is then imported into FireAlpaca for additional refinements.
 
 Nagakara – Celestial Herald of Ganesha
 
-### Motif: Transformation, judgment, destiny
+### Motif: 
 
-### Inspiration: Javanese legend of Baru Klinting, Hindu mythology
+Transformation, judgment, destiny
 
-### Bio: Once betrayed and slain, Kara was reborn by Ganesha as a celestial dragon, tasked with delivering divine messages and guiding souls toward their true path.
+### Inspiration: 
+
+Javanese legend of Baru Klinting, Hindu mythology
+
+### Bio: 
+
+Once betrayed and slain, Kara was reborn by Ganesha as a celestial dragon, tasked with delivering divine messages and guiding souls toward their true path.
 
 <div align="center">
 

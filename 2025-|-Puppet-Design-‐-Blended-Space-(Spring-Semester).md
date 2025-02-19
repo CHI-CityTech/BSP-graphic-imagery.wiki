@@ -24,6 +24,8 @@ As part of the preparation process, the character's structure is modified by rem
 The finalized image is then imported into FireAlpaca for additional refinements. At this stage, the design is adjusted to ensure it is cuttable, durable, and detailed enough for laser cutting. 
 
 
+## Blended Puppet Design Space
+
 ### Nagikara | World Serpent | Human Form ( Celestial Herald of Ganeshia)
 
 <u>Character Motif:</u> World Serpent, Celestial Judge 

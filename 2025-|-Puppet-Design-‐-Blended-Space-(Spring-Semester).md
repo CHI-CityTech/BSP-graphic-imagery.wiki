@@ -26,7 +26,13 @@ The finalized image is then imported into FireAlpaca for additional refinements.
 
 ### Nagikara | World Serpent | Human Form 
 
-Nagakara, a divine messenger of the deity Ganesha, was once a kind-hearted girl named Kara who faced betrayal and death. Moved by her spirit, Ganesha resurrected her as a celestial dragon, tasking her with delivering messages and testing the hearts of others. Inspired by the Javanese legend of Baru Klinting, she challenges people to prove their kindness and embrace their destiny, guiding them toward their true path.
+Nagakara – Celestial Herald of Ganesha
+
+### Motif: Transformation, judgment, destiny
+
+### Inspiration: Javanese legend of Baru Klinting, Hindu mythology
+
+### Bio: Once betrayed and slain, Kara was reborn by Ganesha as a celestial dragon, tasked with delivering divine messages and guiding souls toward their true path.
 
 <div align="center">
 

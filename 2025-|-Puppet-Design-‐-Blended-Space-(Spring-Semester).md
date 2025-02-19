@@ -26,6 +26,8 @@ The finalized image is then imported into FireAlpaca for additional refinements.
 
 ## Blended Puppet Design Space
 
+This section showcases puppets that may appear in the show, highlighting their design inspirations, assembly process, and final appearance. It also includes design templates and explains how the puppets are constructed. Additionally, this space explores their integration into the blended puppet environment, combining traditional craftsmanship with digital techniques.
+
 ### Nagikara | World Serpent | Human Form ( Celestial Herald of Ganeshia)
 
 <u>Character Motif:</u> World Serpent, Celestial Judge 

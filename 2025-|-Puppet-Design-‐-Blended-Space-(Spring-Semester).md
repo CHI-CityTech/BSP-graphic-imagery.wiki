@@ -34,7 +34,7 @@ This section showcases puppets that may appear in the show, highlighting their d
 
 <u>Inspiration:</u> Javanese legend of Baru Klinting, Hindu mythology
 
-<u>Character Bio:</u> Once betrayed and slain, Kara was reborn by Ganesha as a celestial dragon, tasked with delivering divine messages and guiding souls toward their true path.
+"Once betrayed and slain, Kara was reborn by Ganesha as a celestial dragon, tasked with delivering divine messages and guiding souls toward their true path."
 
 <div align="center">
 

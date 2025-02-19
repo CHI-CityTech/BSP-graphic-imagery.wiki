@@ -26,19 +26,13 @@ The finalized image is then imported into FireAlpaca for additional refinements.
 
 ### Nagikara | World Serpent | Human Form 
 
-Nagakara – Celestial Herald of Ganesha
+Nagikara – Celestial Herald of Ganeshia
 
-### Motif: 
+<u>Motif:</u> World Serpent, Celestial Judge 
 
-Transformation, judgment, destiny
+<u>Inspiration:</u> Javanese legend of Baru Klinting, Hindu mythology
 
-### Inspiration: 
-
-Javanese legend of Baru Klinting, Hindu mythology
-
-### Bio: 
-
-Once betrayed and slain, Kara was reborn by Ganesha as a celestial dragon, tasked with delivering divine messages and guiding souls toward their true path.
+<u>Character Bio:</u> Once betrayed and slain, Kara was reborn by Ganesha as a celestial dragon, tasked with delivering divine messages and guiding souls toward their true path.
 
 <div align="center">
 

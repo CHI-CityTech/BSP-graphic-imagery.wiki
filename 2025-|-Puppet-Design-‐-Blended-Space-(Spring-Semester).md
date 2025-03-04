@@ -58,5 +58,5 @@ This virtual puppet is part of a new generation created using an AI-generated te
 </div>
 
 
-### King Henry 
+
 

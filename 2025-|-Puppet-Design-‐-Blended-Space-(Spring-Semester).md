@@ -62,3 +62,11 @@ Above is the theoretical design for Nagikara in her dragon form. However, this v
 
 ### Tiger 
 
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/Tiger.png?raw=true)
+
+</div>
+
+
+

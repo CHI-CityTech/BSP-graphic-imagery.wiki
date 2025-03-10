@@ -1,2 +1,8 @@
 
 This semester, we are building upon the framework established last semester, refining and enhancing it to create a more immersive experience for our production. Our goal is to develop a space that fully draws the audience into the world we are crafting, making the production feel more engaging and lifelike. By improving the structure and integrating more dynamic elements, we aim to deepen the sense of immersion and connection between the audience and the story being told.
+
+
+## Enhancing Visual Consistency with Scenario AI
+
+
+For the animated backgrounds, Scenario AI was used to refine and develop the world designs needed for our production. Scenario is an invaluable tool due to its ability to maintain artistic consistency. Unlike ChatGPT, which relies heavily on algorithms to generate backgrounds, Scenario specializes in creating artwork that not only responds to prompts but also adheres to a specific art style. This ensures that all generated pieces blend seamlessly, maintaining a cohesive visual identity within the same genre.

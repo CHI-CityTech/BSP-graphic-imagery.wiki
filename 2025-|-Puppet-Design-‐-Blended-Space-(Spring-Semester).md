@@ -55,6 +55,9 @@ This virtual puppet is part of a new generation created using an AI-generated te
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/NagiKara%20(Dragon%20Form).png?raw=true)
 
 
+Above is the theoretical design for Nagikara in her dragon form. However, this version of the puppet does not fully achieve the intended look, as the serpent is meant to appear much larger. To address this, the puppet design was modified by removing the bottom coils of the serpent while keeping the individual head section. The coils were then replaced with separate coil segments positioned in the background, creating the illusion of a much larger serpent.
+
+
 </div>
 
 

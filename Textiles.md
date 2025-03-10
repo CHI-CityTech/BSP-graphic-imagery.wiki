@@ -18,6 +18,7 @@
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Textiles/Washed-silk-04-det.jpeg?raw=true)
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Textiles/Wave-overlay-fabric-01.jpeg?raw=true)
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Textiles/_Feb2025-BUF3246-paintedsilk-01.jpg?raw=true)
-![]()
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Textiles/IMG_2448.jpeg?raw=true)
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Textiles/IMG_2451.jpeg?raw=true)
 ![]()
 ![]()

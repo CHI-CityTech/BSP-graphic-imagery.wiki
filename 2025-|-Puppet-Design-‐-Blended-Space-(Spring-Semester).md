@@ -70,3 +70,6 @@ Above is the theoretical design for Nagikara in her dragon form. However, this v
 
 
 
+This is a virtual representation of the tiger puppet. Like the Nagikara serpent puppet, it was designed with stage adaptability in mind while preserving the essence of its character. The original concept featured multiple joints, but the design was later refined to incorporate adjustable legs for greater flexibility. To address concerns about structural fragility due to the intricate details, the virtual model includes reinforced elements. A transparent material, such as acrylic, is proposed for the back of the puppet to enhance durability during performances while maintaining its visual integrity.
+
+

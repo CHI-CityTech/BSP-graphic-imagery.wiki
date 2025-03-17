@@ -19,3 +19,29 @@ https://vmake.ai/video-watermark-remover/upload (Background Remover)
 For the animated backgrounds, Scenario AI was used to refine and develop the world designs needed for our production. Scenario is an invaluable tool due to its ability to maintain artistic consistency. Unlike ChatGPT, which relies heavily on algorithms to generate backgrounds, Scenario specializes in creating artwork that not only responds to prompts but also adheres to a specific art style. This ensures that all generated pieces blend seamlessly, maintaining a cohesive visual identity within the same genre.
 
 
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/River.png?raw=true)
+
+</div>
+
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Kunti-Karna%20House.png?raw=true)
+
+</div>
+
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Forest.png?raw=true)
+
+</div>
+
+<div align="center">
+
+![]()
+
+</div>

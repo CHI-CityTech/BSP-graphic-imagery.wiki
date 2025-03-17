@@ -22,6 +22,20 @@ For the animated backgrounds, Scenario AI was used to refine and develop the wor
 
 <div align="center">
 
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Castle%20Day.png?raw=true)
+
+</div>
+
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Castle%20Night.png?raw=true)
+
+</div>
+
+
+<div align="center">
+
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/River.png?raw=true)
 
 </div>
@@ -45,3 +59,6 @@ For the animated backgrounds, Scenario AI was used to refine and develop the wor
 ![]()
 
 </div>
+
+
+

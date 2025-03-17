@@ -66,6 +66,9 @@ This virtual puppet is part of a new generation created using an AI-generated te
 Above is the theoretical design for Nagikara in her dragon form. However, this version of the puppet does not fully achieve the intended look, as the serpent is meant to appear much larger. To address this, the puppet design was modified by removing the bottom coils of the serpent while keeping the individual head section. The coils were then replaced with separate coil segments positioned in the background, creating the illusion of a much larger serpent.
 
 
+
+The dragon's design was later adjusted to emphasize its heads, while the coils were redistributed into different segments for better movement. Since the dragon would be in constant motion throughout the play, keeping a coil that made it look stationary didn’t make sense. To maintain a more fluid and dynamic appearance, the original base design was ultimately scrapped in favor of a more adaptable structure.
+
 ### Tiger 
 
 <div align="center">

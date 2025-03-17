@@ -1,6 +1,5 @@
 
-
-### Background Archive: https://drive.google.com/drive/u/1/folders/1UhG4TP0GG4qqV0njPhHWcRm3oKod-fG-
+Background Archive: https://drive.google.com/drive/u/1/folders/1UhG4TP0GG4qqV0njPhHWcRm3oKod-fG-
 
 This semester, we are building upon the framework established last semester, refining and enhancing it to create a more immersive experience for our production. Our goal is to develop a space that fully draws the audience into the world we are crafting, making the production feel more engaging and lifelike. By improving the structure and integrating more dynamic elements, we aim to deepen the sense of immersion and connection between the audience and the story being told.
 

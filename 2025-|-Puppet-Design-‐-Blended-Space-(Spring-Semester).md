@@ -15,7 +15,11 @@ At the same time, the script, written by our head scriptwriter, Tshari, continue
 
 ## Creating Our Virtual Puppets
 
+<div align="center">
+
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/King.png?raw=true)
+
+</div>
 
 This semester, our puppets begin as concepts and ideas, shaped by the script and the characters needed for the production. After reviewing the storyline, we identify the potential characters that will appear and explore their visual and narrative roles.
 

@@ -20,7 +20,68 @@ Save the file as an Adobe Illustrator (.AI) file.
 5. After completing these steps, we sent the templates to our CLT (Computerized Laser Cutter) for laser printing.
 
 
-## Fabrication Prototypes:
+## Sizing:
 
 The first puppets printed were the tiger and the dragon, as their larger size helped us determine the appropriate scale for the humanoid puppets. Compared to previous years, these puppets were significantly bigger, leading us to adjust the dimensions of our preexisting designs. Having templates of the newly sized puppets allowed us to better measure and define the parameters for the new models.
+
+
+# Puppet Prototype Development  
+
+Through extensive research and development, we explored different approaches to puppet construction, testing durability, articulation, and material efficiency. Our early prototypes were categorized as **practice puppets**, leading to refinements that influenced later designs.  
+
+---
+
+## Chipboard Prototype (First Version)  
+
+This **initial prototype** was made from a **single layer of chipboard**, making it **lightweight but fragile**, prone to bending and damage. Additionally, early designs featured **rivets** that restricted **smooth limb articulation**.  
+
+Despite its **thin structure**, the puppet’s **larger size** provided some durability. Hole placement was carefully managed to prevent **structural failure** after laser cutting. While not the most robust, these puppets serve as **emergency backups** in case a primary puppet malfunctions during a performance.  
+
+### Puppets Created:  
+- **Tiger**  
+- **Nagikara (Serpent Head)**  
+- **Karna V.2**  
+- **Dronacharya V.2**  
+
+---
+
+## Chipboard Prototype (Revised Version)  
+
+This **updated version** retained many features of the **first prototype** but introduced a **key improvement**: **larger joint holes** for rivets, allowing for **looser, more fluid movement**.  
+
+This improvement laid the groundwork for later **hybrid models**, particularly for characters that required **greater articulation and flexibility**.  
+
+### Puppets Updated:  
+
+- **Tiger** (Enhanced articulation)  
+- **Karna V.2** (Enhanced articulation)  
+
+---
+
+## Reinforced Chipboard Prototype  
+
+This iteration focused on **durability improvements** using available materials. A key test case was the **Kunti puppet**, which previously suffered from **structural weakness due to excessive holes**, leading to **rapid wear and tear**.  
+
+To address this issue, modifications included: 
+ 
+- **Larger rivets** that reinforced joints but reduced mobility.  
+- **Fewer cutouts**, improving structural integrity and preventing unnecessary light exposure.  
+
+This model **laid the foundation** for our **Acrylic Prototype**, which aims to balance **strength and light permeability**. The goal is to create a puppet that can withstand performance stress **without requiring manual hole adjustments** after laser cutting.  
+
+### Puppet Reinforced:  
+
+- **Kunti**  
+
+---
+
+This documentation serves as a **reference for future improvements** and **design iterations** in puppet development.
+
+
+
+
+
+
+
+
 

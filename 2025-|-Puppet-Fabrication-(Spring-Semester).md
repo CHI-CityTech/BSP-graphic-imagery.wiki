@@ -20,7 +20,7 @@ Save the file as an Adobe Illustrator (.AI) file.
 5. After completing these steps, we sent the templates to our CLT (Computerized Laser Cutter) for laser printing.
 
 
-## Sizing:
+## Shaping Giants: The Dragon and the Tiger:
 
 The first puppets printed were the tiger and the dragon, as their larger size helped us determine the appropriate scale for the humanoid puppets. Compared to previous years, these puppets were significantly bigger, leading us to adjust the dimensions of our preexisting designs. Having templates of the newly sized puppets allowed us to better measure and define the parameters for the new models.
 

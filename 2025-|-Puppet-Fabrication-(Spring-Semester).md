@@ -27,11 +27,23 @@ The first puppets printed were the tiger and the dragon, as their larger size he
 
 # Puppet Prototype Development  
 
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/Laser%20Cutter.png?raw=true)
+
+</div>
+
 Through extensive research and development, we explored different approaches to puppet construction, testing durability, articulation, and material efficiency. Our early prototypes were categorized as **practice puppets**, leading to refinements that influenced later designs.  
 
 ---
 
 ## Chipboard Prototype (First Version)  
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/Proto-Tiger.jpg?raw=true)
+
+</div>
 
 This **initial prototype** was made from a **single layer of chipboard**, making it **lightweight but fragile**, prone to bending and damage. Additionally, early designs featured **rivets** that restricted **smooth limb articulation**.  
 

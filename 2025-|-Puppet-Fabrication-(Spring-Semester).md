@@ -87,6 +87,44 @@ This model **laid the foundation** for our **Acrylic Prototype**, which aims to 
 
 ---
 
+# Puppet Mounting and Structural Considerations  
+**Date of Entry:** March 19, 2025  
+
+## Overview  
+Following the formation of various puppet models, a selection process was conducted to identify those eligible for mounting and performance testing. The first four models chosen for evaluation included:  
+
+- **Kunti** (Older Brother)  
+- **Karna** (Younger Brother)  
+- **Dronacharya** (The Legendary Archer)  
+- **The Tiger**  
+
+## Puppet Mounting Process  
+
+### Drilling Mounting Holes  
+- A **1/16-inch drill bit** was used to create holes in the mounting sticks.  
+- These holes prevent the puppets from slipping off during handling.  
+- Sticks with **one hole** were designated for controlling arms or limbs, while sticks with **two holes** were attached to different parts of the puppet’s body for enhanced control.  
+
+### Securing Puppets to Rods  
+- **Metal wire** was used to fasten the puppets to the rods while ensuring some flexibility to preserve the puppet’s structure.  
+- **Gaffer's tape** was applied to reinforce the wires and maintain stability throughout use.  
+
+## Design Advantages and Challenges  
+
+### Advantages  
+- The wire attachments allow for easy removal and transfer of puppets between different mounting systems.  
+- The current design serves as a functional prototype while final production puppets are still being developed.  
+
+### Challenges  
+- The use of **gaffer’s tape** can compromise the durability of the control sticks over time.  
+- Some puppets, particularly those requiring **acrylic reinforcements**, remain in production. This is necessary for maintaining structural integrity, as excessive drilling weakens their frames.  
+
+## Production Status and Contingency Plan  
+
+At the time of this report, the **Dragon puppet** remains in development and requires acrylic materials. Additionally, other puppets with delicate structures may also need acrylic reinforcement. These prototype puppets currently serve as interim substitutes for testing and practice. If production delays persist and the final puppets are not completed in time, there is a possibility that these prototypes will be used in the final presentation.  
+
+
+
 This documentation serves as a **reference for future improvements** and **design iterations** in puppet development.
 
 

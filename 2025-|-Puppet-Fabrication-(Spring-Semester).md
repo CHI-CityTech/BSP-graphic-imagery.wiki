@@ -24,7 +24,7 @@ After converting the files to SVG, they were opened in Adobe Illustrator, where 
 4. If the template has an unwanted box outline, remove it by selecting the corresponding layer in the Layers panel and deleting it.
 Save the file as an Adobe Illustrator (.AI) file.
 
-5. After completing these steps, we sent the templates to our CLT (Computerized Laser Cutter) for laser printing.
+5. After completing these steps, we sent the templates to our CLT for laser printing.
 
 
 ## Shaping Giants: The Dragon and the Tiger:

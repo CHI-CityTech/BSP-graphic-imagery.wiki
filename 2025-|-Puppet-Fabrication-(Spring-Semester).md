@@ -106,7 +106,9 @@ Following the formation of various puppet models, a selection process was conduc
 - Sticks with **one hole** were designated for controlling arms or limbs, while sticks with **two holes** were attached to different parts of the puppet’s body for enhanced control.  
 
 <div align="center">
+
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/Wired%20Control%20Joint.jpg?raw=true)
+
 </div>
 
 ### Securing Puppets to Rods  
@@ -115,7 +117,9 @@ Following the formation of various puppet models, a selection process was conduc
 
 
 <div align="center">
+
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/3%20Puppets.jpg?raw=true)
+
 </div>
 
 ## Design Advantages and Challenges  

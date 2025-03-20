@@ -1,3 +1,10 @@
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/Room%20V102.jpg?raw=true)
+
+</div>
+
+
 
 3/10/2025 - 3/12/2025
 As part of the design department’s agenda, we began fabricating life-sized templates for our show.
@@ -89,6 +96,12 @@ This model **laid the foundation** for our **Acrylic Prototype**, which aims to 
 
 # Puppet Mounting and Structural Considerations  
 **Date of Entry:** March 19, 2025  
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/Mounting_1.jpg?raw=true)
+
+</div>
 
 ## Overview  
 Following the formation of various puppet models, a selection process was conducted to identify those eligible for mounting and performance testing. The first four models chosen for evaluation included:  

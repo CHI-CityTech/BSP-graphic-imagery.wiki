@@ -105,9 +105,18 @@ Following the formation of various puppet models, a selection process was conduc
 - These holes prevent the puppets from slipping off during handling.  
 - Sticks with **one hole** were designated for controlling arms or limbs, while sticks with **two holes** were attached to different parts of the puppet’s body for enhanced control.  
 
+<div align="center">
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/Wired%20Control%20Joint.jpg?raw=true)
+</div>
+
 ### Securing Puppets to Rods  
 - **Metal wire** was used to fasten the puppets to the rods while ensuring some flexibility to preserve the puppet’s structure.  
 - **Gaffer's tape** was applied to reinforce the wires and maintain stability throughout use.  
+
+
+<div align="center">
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/3%20Puppets.jpg?raw=true)
+</div>
 
 ## Design Advantages and Challenges  
 

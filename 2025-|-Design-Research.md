@@ -18,3 +18,12 @@ Throughout the project, I also integrated AI tools to enhance original character
 
 In the fall semester, I pushed ChatGPT’s image generation capabilities further, testing its ability to retain character traits and design continuity across scenes. Additionally, I began experimenting with Scenario AI, a tool capable of preserving consistent art styles. This proved especially valuable for ensuring that characters and backgrounds shared a unified visual identity, avoiding the mismatched look that can occur with generative models.
 
+
+# Spring Research Focus – Advancing AI Integration:
+
+During the spring semester, we took a new approach to integrating AI into our creative workflow. One of the key improvements this year was the enhanced quality of the assets we produced for the show. These improvements included more immersive and visually consistent backgrounds, which exhibited fewer glitches than those created in previous iterations.
+
+Additionally, we achieved greater consistency in character design by reusing the same base prompts and adhering to a predefined visual template. This helped ensure that AI-generated characters maintained their original look and feel across different scenes and poses, which was a major step forward from earlier experiments.
+
+For more information on our research into creating cohesive virtual backgrounds, feel free to explore the link below:
+

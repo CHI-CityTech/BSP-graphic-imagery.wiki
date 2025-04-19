@@ -4,7 +4,7 @@ One of the highlights of working with City Tech’s Center for Holistic Integrat
 
 During last year’s research cycle, I focused on how AI-powered image generation—particularly using tools integrated with ChatGPT—can support visual storytelling. While AI can produce compelling visual content, it also comes with limitations that require human oversight and creative direction.
 
-“Image generation has been essential in helping me create immersive settings for my games. One of the main limitations of Twine, a text-based game development tool, is its reliance on written narrative alone. Without visuals, it can be harder to draw players into the world. By integrating AI-generated imagery, I was able to introduce character references and enhance the storytelling experience.”
+**“Image generation has been essential in helping me create immersive settings for my games. One of the main limitations of Twine, a text-based game development tool, is its reliance on written narrative alone. Without visuals, it can be harder to draw players into the world. By integrating AI-generated imagery, I was able to introduce character references and enhance the storytelling experience.”**
 
 Character development proved to be one of the more challenging aspects of the project. AI-generated characters often lack consistency and are prone to subtle variations, which can break immersion. To solve this, I implemented two types of design approaches:
 

@@ -1,5 +1,7 @@
 # Blending AI Art with Human Creativity – Undergraduate Research Reflection:
 
+Samuel Cheung
+
 One of the highlights of working with City Tech’s Center for Holistic Integrations, directed by Professor David Smith, and participating in City Tech’s Undergraduate Research Program, was exploring the intersection of AI-generated art and human creativity. Images play a crucial role in how we perceive and engage with the world, offering new perspectives and expanding the way we tell stories.
 
 During last year’s research cycle, I focused on how AI-powered image generation—particularly using tools integrated with ChatGPT—can support visual storytelling. While AI can produce compelling visual content, it also comes with limitations that require human oversight and creative direction.

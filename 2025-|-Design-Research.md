@@ -1,1 +1,18 @@
-TBA
+# Blending AI Art with Human Creativity – Undergraduate Research Reflection:
+
+One of the highlights of working with City Tech’s Center for Holistic Integrations, directed by Professor David Smith, and participating in City Tech’s Undergraduate Research Program, was exploring the intersection of AI-generated art and human creativity. Images play a crucial role in how we perceive and engage with the world, offering new perspectives and expanding the way we tell stories.
+
+During last year’s research cycle, I focused on how AI-powered image generation—particularly using tools integrated with ChatGPT—can support visual storytelling. While AI can produce compelling visual content, it also comes with limitations that require human oversight and creative direction.
+
+“Image generation has been essential in helping me create immersive settings for my games. One of the main limitations of Twine, a text-based game development tool, is its reliance on written narrative alone. Without visuals, it can be harder to draw players into the world. By integrating AI-generated imagery, I was able to introduce character references and enhance the storytelling experience.”
+
+Character development proved to be one of the more challenging aspects of the project. AI-generated characters often lack consistency and are prone to subtle variations, which can break immersion. To solve this, I implemented two types of design approaches:
+
+Template Characters: Designed with front, side, and back views to ensure consistency across multiple scenes.
+
+Generative Characters: Based on a core design but adapted for dynamic scenes and different poses, allowing for visual flexibility while maintaining the character’s identity.
+
+Throughout the project, I also integrated AI tools to enhance original character sketches. Some of the designs started as hand-drawn concepts, which were then refined using AI to create polished, high-quality versions suited for performance and gameplay.
+
+In the fall semester, I pushed ChatGPT’s image generation capabilities further, testing its ability to retain character traits and design continuity across scenes. Additionally, I began experimenting with Scenario AI, a tool capable of preserving consistent art styles. This proved especially valuable for ensuring that characters and backgrounds shared a unified visual identity, avoiding the mismatched look that can occur with generative models.
+

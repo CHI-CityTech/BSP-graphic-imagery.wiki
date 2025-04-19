@@ -58,7 +58,11 @@ The Kunti puppet remains unchanged from its original design. However, one of its
 
 </div>
 
-Above is the theoretical design for the dragon puppet. The insperation behind this design was originated from Nagikara's design. For more information about this character click this link:  However, this version of the puppet does not fully achieve the intended look, as the serpent is meant to appear much larger. To address this, the puppet design was modified by removing the bottom coils of the serpent while keeping the individual head section. The coils were then replaced with separate coil segments positioned in the background, creating the illusion of a much larger serpent.
+Above is the theoretical design for the dragon puppet. The inspiration behind this design was originated from Nagikara's design. 
+
+For more information about this character click this link:  
+
+However, this version of the puppet does not fully achieve the intended look, as the serpent is meant to appear much larger. To address this, the puppet design was modified by removing the bottom coils of the serpent while keeping the individual head section. The coils were then replaced with separate coil segments positioned in the background, creating the illusion of a much larger serpent.
 
 
 

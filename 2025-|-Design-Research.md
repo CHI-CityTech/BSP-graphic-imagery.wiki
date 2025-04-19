@@ -25,5 +25,5 @@ During the spring semester, we took a new approach to integrating AI into our cr
 
 Additionally, we achieved greater consistency in character design by reusing the same base prompts and adhering to a predefined visual template. This helped ensure that AI-generated characters maintained their original look and feel across different scenes and poses, which was a major step forward from earlier experiments.
 
-For more information on our research into creating cohesive virtual backgrounds, feel free to explore the link below:
+For more information on our research into creating cohesive virtual backgrounds, feel free to explore the link below: https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Virtual-Backgrounds
 

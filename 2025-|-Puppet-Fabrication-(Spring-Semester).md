@@ -150,8 +150,27 @@ Following the formation of various puppet models, a selection process was conduc
 At the time of this report, the **Dragon puppet** remains in development and requires acrylic materials. Additionally, other puppets with delicate structures may also need acrylic reinforcement. These prototype puppets currently serve as interim substitutes for testing and practice. If production delays persist and the final puppets are not completed in time, there is a possibility that these prototypes will be used in the final presentation.  
 
 
+## Acrylic Dragon Puppet – Seesha, the Ancient Serpent
+
+The puppet designed for Seesha, the ancient serpent character, began as a laser-cut chipboard base. As the build progressed and spring mechanisms were added for movement, it quickly became clear that the structure needed reinforcement. Acrylic sheets were introduced to strengthen the form, and this change opened up creative possibilities for working with color and light.
+
+During testing, I started applying theatrical lighting gels to the acrylic panels, allowing light to shine through the puppet and add layers of vibrant color. The idea was to give Seesha a luminous, otherworldly presence — something that would work well both on stage and on screen. The effect suited the character’s mythic, dreamlike role in the story.
+
+## Gel Mishap and Discovery
+The first round of gel installation didn’t go as planned. The super glue reacted poorly with the gel material, causing the colors to melt and bleed into one another. Surprisingly, this accident created a unique stained-glass effect. When lit from behind, the warped colors fractured the light in a way that resembled dragon scales — organic, unpredictable, and strangely beautiful.
+
+Rather than scrap the idea, I leaned into it. Each of Seesha’s heads was fitted with a different mix of gels, representing shifting emotions and identities. The final result wasn’t part of the original plan, but it added depth to the puppet — visually and symbolically — and captured the spirit of the character more than a polished, symmetrical design ever could.
+
+
+
+
+
 
 This documentation serves as a **reference for future improvements** and **design iterations** in puppet development.
+
+
+
+
 
 
 

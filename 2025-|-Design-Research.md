@@ -8,9 +8,9 @@ During last year’s research cycle, I focused on how AI-powered image generatio
 
 Character development proved to be one of the more challenging aspects of the project. AI-generated characters often lack consistency and are prone to subtle variations, which can break immersion. To solve this, I implemented two types of design approaches:
 
-Template Characters: Designed with front, side, and back views to ensure consistency across multiple scenes.
+**Template Characters:** Designed with front, side, and back views to ensure consistency across multiple scenes.
 
-Generative Characters: Based on a core design but adapted for dynamic scenes and different poses, allowing for visual flexibility while maintaining the character’s identity.
+**Generative Characters:** Based on a core design but adapted for dynamic scenes and different poses, allowing for visual flexibility while maintaining the character’s identity.
 
 Throughout the project, I also integrated AI tools to enhance original character sketches. Some of the designs started as hand-drawn concepts, which were then refined using AI to create polished, high-quality versions suited for performance and gameplay.
 

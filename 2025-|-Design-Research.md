@@ -39,7 +39,7 @@ Start by using a threshold remover tool online (or if you have access to Adobe s
 
 You can also leave light shapes or impressions where joints or special features will go. These can help guide where you’ll eventually attach moving parts or add detailing.
 
-Once you’re happy with how it looks, download the image and drag it into FireAlpaca to start cleaning it up or preparing it for prossesing.
+Once you’re happy with how it looks, download the image and drag it into FireAlpaca to start cleaning it up or preparing it for processing.
 
 
 

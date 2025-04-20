@@ -25,15 +25,15 @@ Before diving into this part of the tutorial, make sure you know which character
 
 Make sure to install, subscribe, or purchase the following tools. These will be essential throughout this stage:
 
-FireAlpaca – Drawing software. You’ll be designing and editing your characters here.
+* FireAlpaca – Drawing software. You’ll be designing and editing your characters here.
 
-RemoveBG – A simple background remover. Perfect for cleaning up sprites.
+* RemoveBG – A simple background remover. Perfect for cleaning up sprites.
 
-ChatGPT – For generating base character images or ideas when you're short on time or inspiration.
+* ChatGPT – For generating base character images or ideas when you're short on time or inspiration.
 
-Scenario AI – Great for refining your characters and keeping their design consistent.
+* Scenario AI – Great for refining your characters and keeping their design consistent.
 
-A Drawing Pad – I personally use a Wacom tablet, but anything that works for you is fine!
+* A Drawing Pad – I personally use a Wacom tablet, but anything that works for you is fine!
 
 ## Getting the Feel of Your Character:
 

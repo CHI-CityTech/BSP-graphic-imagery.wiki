@@ -115,3 +115,19 @@ Make sure your generated character has both arms and both feet clearly visible. 
 
 If your character keeps generating with weird or missing limbs—don’t stress. Sometimes AI gets a little stubborn. Just do your best for now. We’ll figure out a workaround later
 
+
+## Creating Your Shadow Puppets:
+
+Feeling stuck on how to turn your character into a shadow puppet? Don’t worry—I’ve got you.
+
+Start by using a threshold remover tool online (or if you have access to Adobe software, you can do it there too). The goal here is to convert your image into a clean black silhouette.
+
+🖤 Black areas = solid parts of the puppet
+
+⚪ White areas = holes (these will be the cutouts made by the laser cutter)
+
+You can also leave light shapes or impressions where joints or special features will go. These can help guide where you’ll eventually attach moving parts or add detailing.
+
+Once you’re happy with how it looks, download the image and drag it into FireAlpaca to start cleaning it up or preparing it for print.
+
+

@@ -107,3 +107,5 @@ Scenario is especially good at using these as a base and polishing them into a c
 
 5. Select how many images you want per batch (up to 4 images per generation, each costing 20 credits), then click Generate.
 
+6. Don’t use Scenario’s AI to remove backgrounds—it will charge you credits, and you can remove them for free using other tools like RemoveBG.
+

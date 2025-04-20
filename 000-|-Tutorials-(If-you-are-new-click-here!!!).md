@@ -71,3 +71,39 @@ Open up FireAlpaca and start experimenting. It has a helpful layering system—y
 
 Once you're familiar with the layout, feel free to start sketching.
 And don’t worry—you don’t have to be a perfect artist. Even a rough drawing is better than nothing. If you're pressed for time or prefer working from a concept rather than a sketch, open ChatGPT and move on to the next step.
+
+
+## Image / Sprite Generation Using ChatGPT and Scenario AI:
+
+If you’re here because you finished Part One—awesome! You're already on the right track.
+ChatGPT is a great place to begin when you're just starting out with sprite generation. You can use it to brainstorm ideas or even generate base images if you're short on time or don't feel confident in your drawing skills yet.
+
+But if you’re looking for more refined, detailed, and consistent sprite art—Scenario AI is where you want to go next.
+
+## Why Scenario AI?
+
+Here’s what makes Scenario worth using:
+
+_** * Better character refinement – It can take your rough concept and turn it into something polished.**_
+
+_** * Consistent artistic style – Once you start generating characters using the same model, your art will look like it all belongs in the same world.**_
+
+Heads Up Before Subscribing
+Choose the $15/month plan. It gives you 1,500 generation credits per month.
+
+If you cancel your subscription, all your generated files will be deleted within 30 days, and you’ll lose any unused credits, no matter how many you had left. (Yeah… not ideal, but good to know.)
+
+## How to Use Scenario for Sprite Generation:
+
+1. Once your account is set up, go to the “Images” section and click Generate.
+
+2. Choose a model to start with. We recommend trying “Post-Apocalyptic Fantasy” if it fits your theme, but feel free to experiment.
+
+3. Write your character prompt – Describe how your character looks, moves, or feels.
+   Example: “Teen archer in forest robes, green-gold color scheme, layered armor, wind-tossed hair”
+
+4. If you have a reference image or a sketch, drag and drop it into the Reference Image tab—or just paste it using Ctrl + V.
+Scenario is especially good at using these as a base and polishing them into a clean design.
+
+5. Select how many images you want per batch (up to 4 images per generation, each costing 20 credits), then click Generate.
+

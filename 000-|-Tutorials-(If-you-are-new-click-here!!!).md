@@ -6,9 +6,9 @@ Images are a huge part of what makes our show work. Whether it’s video, still 
 
 This tutorial will walk you through:
 
-_**• How to create your own immersive virtual backgrounds using a mix of editing, AI, and stock video**_
-
 _**• How to build character sprites that feel like they belong in the world—thanks to a little creative teamwork with AI**_
+
+_**• How to create your own immersive virtual backgrounds using a mix of editing, AI, and stock video**_
 
 _**• How to design and make your own shadow puppet, from base shape to finished piece**_
 

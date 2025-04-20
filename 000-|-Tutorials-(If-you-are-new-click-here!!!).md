@@ -109,3 +109,9 @@ Scenario is especially good at using these as a base and polishing them into a c
 
 6. Don’t use Scenario’s AI to remove backgrounds—it will charge you credits, and you can remove them for free using other tools like RemoveBG.
 
+## A quick note about character poses:
+
+Make sure your generated character has both arms and both feet clearly visible. Avoid images where arms are cut off, hidden behind the body, or look glitched. These kinds of issues can cause problems later when animating or rigging the sprite.
+
+If your character keeps generating with weird or missing limbs—don’t stress. Sometimes AI gets a little stubborn. Just do your best for now. We’ll figure out a workaround later
+

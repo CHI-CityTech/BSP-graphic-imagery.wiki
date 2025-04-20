@@ -15,3 +15,59 @@ _**• How to create your own immersive virtual backgrounds using a mix of editi
 _**• How to design and make your own shadow puppet, from base shape to finished piece**_
 
 Let’s dive in—and show you how the pieces come together behind the curtain.
+
+
+When starting out with creating an immersive and fun story for any production, your characters' designs are one of the most important pieces of the puzzle.
+
+Before diving into this part of the tutorial, make sure you know which characters will appear in your show. As a graphic designer, your job is to bring those characters (and any key items) to life based on what’s written in the script.
+
+## Tools You'll Need
+
+Make sure to install, subscribe, or purchase the following tools. These will be essential throughout this stage:
+
+FireAlpaca – Drawing software. You’ll be designing and editing your characters here.
+
+RemoveBG – A simple background remover. Perfect for cleaning up sprites.
+
+ChatGPT – For generating base character images or ideas when you're short on time or inspiration.
+
+Scenario AI – Great for refining your characters and keeping their design consistent.
+
+A Drawing Pad – I personally use a Wacom tablet, but anything that works for you is fine!
+
+## Getting the Feel of Your Character:
+
+Before sketching anything, take some time to study your character. What makes them unique? What do they want? What do they fear? Write down any traits or details that stand out—these will guide your design choices.
+
+Take a look at these two characters from our 2025 production as an example:
+
+Kunti, the older brother, has a stern, grounded personality. His puppet design reflects that: more traditional, firm posture, minimal movement—he wants a quiet, cultural life.
+
+Karna, the younger brother, wears looser clothing and a flowing robe. His design is more fluid, hinting at his wild ambition to become a legendary archer.
+
+Our show is set in a region inspired by ancient Asia, specifically drawing from Hindu mythology (like the Mahabharata) and Javanese culture. This mix helps influence not just the story, but how the characters look and move.
+
+## Setting Up Your Files:
+
+Organization is key—don’t lose your work or your references! Here's how to set up your folders:
+
+Create a main project folder – Example: Spring2025_BlendedShadowPuppetProduction
+
+Inside it, make another folder called: Character_Workshop
+
+Inside Character_Workshop, make a folder for each character you'll be working on.
+
+Within each character’s folder, create the following:
+
+Character_Concepts – for sketches, notes, references
+
+FireAlpaca_Files – your working files from FireAlpaca
+
+Final_Products – for exports, cleaned images, or files ready for use
+
+## Getting Started in FireAlpaca:
+
+Open up FireAlpaca and start experimenting. It has a helpful layering system—you can draw outlines on the top layers, then add colors underneath without messing anything up. Layers make it easy to test, tweak, and experiment.
+
+Once you're familiar with the layout, feel free to start sketching.
+And don’t worry—you don’t have to be a perfect artist. Even a rough drawing is better than nothing. If you're pressed for time or prefer working from a concept rather than a sketch, open ChatGPT and move on to the next step.

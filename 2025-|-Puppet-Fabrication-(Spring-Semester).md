@@ -4,9 +4,10 @@
 
 </div>
 
-Samuel Cheung 
+**Samuel Cheung ( Puppet Design / Fabrication Designer )**
 
-Ben Watson
+**Ben Watson ( Fabrication Designer / Design Engineer / Puppet Mechanics )**
+
 
 
 3/10/2025 - 3/12/2025

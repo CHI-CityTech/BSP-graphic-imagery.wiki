@@ -172,6 +172,15 @@ The first round of gel installation didn’t go as planned. The super glue react
 Rather than scrap the idea, I leaned into it. Each of Seesha’s heads was fitted with a different mix of gels, representing shifting emotions and identities. The final result wasn’t part of the original plan, but it added depth to the puppet — visually and symbolically — and captured the spirit of the character more than a polished, symmetrical design ever could.
 
 
+# Materials Research – Chipboard vs. Acrylic in Puppet Construction
+
+Through ongoing experimentation, chipboard has proven to be a versatile and reliable material for constructing humanoid puppets. Its lightweight nature and flexibility make it especially well-suited for stage performance, provided it is properly coated and reinforced. When treated correctly, chipboard offers the structural stability needed for smooth operation without wardrobe malfunctions or performance issues.
+
+In contrast, we are still in the testing phase for acrylic-based puppets. While acrylic offers a clean, polished aesthetic and enhanced durability, it also introduces significant challenges. The material is considerably heavier when layered, which adds strain on the puppeteer during extended performances. Another major concern is the fragility of acrylic under pressure or improper handling—a drop or sudden impact could result in cracks or complete breakage.
+
+Given these factors, it is important to use acrylic sparingly and strategically, ensuring that its advantages are not outweighed by its limitations. Our current research is focused on balancing visual impact with performative functionality, identifying the best use cases for each material within the production.
+
+
 
 
 

@@ -1,3 +1,5 @@
+@Samuel Cheung
+
 # Hello and welcome to the Blended Imagery Tutorials tab.
 
 If you’re here, chances are you’re either new to our production—or just curious about how we make everything come alive on screen. Either way, welcome.

@@ -34,6 +34,7 @@ Feeling stuck on how to turn your character into a shadow puppet? Don’t worry�
 Start by using a threshold remover tool online (or if you have access to Adobe software, you can do it there too). The goal here is to convert your image into a clean black silhouette.
 
 🖤 Black areas = solid parts of the puppet
+
 ⚪ White areas = holes (these will be the cutouts made by the laser cutter)
 
 You can also leave light shapes or impressions where joints or special features will go. These can help guide where you’ll eventually attach moving parts or add detailing.

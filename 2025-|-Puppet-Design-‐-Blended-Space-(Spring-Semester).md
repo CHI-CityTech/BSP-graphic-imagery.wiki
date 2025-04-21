@@ -55,7 +55,7 @@ The Kunti puppet remains unchanged from its original design. However, one of its
 
 ### Karna 2.0
 
-<div align="center">
+<div align="center"> (
 
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/Karna%202.0.png?raw=true)
 

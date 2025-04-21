@@ -43,10 +43,24 @@ This virtual puppet is part of a new generation created using an AI-generated te
 
 ### Kunti 
 
+<div align="center">
+
+![](https://github.com/user-attachments/assets/94996787-47a2-434f-ad1d-e0a1ae8dc34e)
+)
+
+</div>
+
 The Kunti puppet remains unchanged from its original design. However, one of its major flaws was the excessive number of holes, which caused the puppet to become structurally unstable. Due to time constraints, there was not enough time to fully reconstruct it. Instead, the puppet served as a template for the creation of the Karna puppet. While the original Kunti puppet lacks stability, future plans will address these issues to ensure its safe and effective use during the live performance.
 
 
 ### Karna 2.0
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/Karna%202.0.png?raw=true)
+
+)
+
 
 Karna 2.0 is an upgraded version of the character from our previous production. In last year’s show, Karna’s puppet was designed using FireAlpaca, but due to tight deadlines, the final output felt rushed—resulting in a wardrobe malfunction during the live performance.
 

@@ -48,6 +48,12 @@ The Kunti puppet remains unchanged from its original design. However, one of its
 
 ### Karna 2.0
 
+Karna 2.0 is an upgraded version of the character from our previous production. In last year’s show, Karna’s puppet was designed using FireAlpaca, but due to tight deadlines, the final output felt rushed—resulting in a wardrobe malfunction during the live performance.
+
+This time around, we approached the design with much more care. Starting with the Kunti puppet as a base, we reworked it to create Karna’s new form. The updated design now shares subtle visual traits with Kunti, reinforcing the fact that they’re brothers, while also reflecting Karna’s individual personality and his dream of becoming an archer.
+
+From the refined image cuts to the chipboard shaping and the puppet prototype, every step was given more attention. We reduced the number of cutout holes in the puppet’s body, which helped improve its durability and stage performance. Thanks to these adjustments, Karna 2.0 is more stable, smoother in motion, and far less likely to fall apart during a live show.
+
 ### Anna Seesha The Ancient Dragon
 
 <div align="center">

@@ -2,7 +2,13 @@
 
 **By Samuel Cheung**
 
-Behind every puppet is a story. When I was younger, I attended a captivating puppet theater performance where skilled puppeteers and artists worked together to bring their characters to life through carefully crafted puppets and immersive backgrounds. In our blended shadow puppet research, the way puppets interact with people and other characters on the big screen plays a crucial role in storytelling. Last semester, time constraints limited our ability to fully develop our characters. This year, we are taking a more structured approach—planning, refining, and testing our digital puppets to ensure they effectively bring our story to life.
+Behind every puppet is a story. When I was younger, I saw a shadow puppet performance that stuck with me—watching artists and puppeteers bring characters to life through careful design and movement. That memory continues to shape how I work on our current productions, especially as we blend traditional and digital methods.
+
+This spring, I focused on improving how we create visual assets for our puppet show, especially using a more organized approach with AI tools. All of our puppets started as original hand-drawn designs. These drawings were used to build the physical puppets and also served as visual references when we began generating digital versions or additional poses using AI.
+
+We reused specific prompts and worked within a fixed style to keep characters visually consistent across different scenes. In earlier semesters, the AI would often generate images that didn’t match from one version to the next. This time, by sticking to one base design and refining the prompt language, we were able to keep the look of our characters steady.
+
+
 
 ## Bringing Characters to Life: From Script to Visual Storytelling
 

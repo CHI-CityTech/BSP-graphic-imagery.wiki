@@ -10,6 +10,13 @@ Character development proved to be one of the more challenging aspects. AI-gener
 
 **Template Characters:**  Structured with front, side, and back views to ensure consistency throughout various puppet and digital scenes.
 
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Kunti_Karna_Tiger.png?raw=true)
+
+</div>
+
 **Generative Characters: ** Built from a core design that could adapt to dynamic storytelling needs, while still maintaining recognizable traits.
 
 Additionally, AI-assisted design was crucial during the fabrication phase of our shadow puppets. Starting from hand-drawn or AI-refined sketches, we used chipboard—a versatile material—for most humanoid puppets due to its flexibility and stage performance reliability. We also experimented with acrylic, but due to its weight and fragility, we limited its use. Improvements in laser-cutting accuracy and design templating helped reduce the risk of wardrobe malfunctions that had occurred in previous performances.

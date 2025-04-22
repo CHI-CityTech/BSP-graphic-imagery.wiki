@@ -37,6 +37,13 @@ During the Spring 2025 semester, the focus of my research was on improving the v
 
 One of the key changes was the use of base prompts and a fixed visual template to guide the generation of character images. In earlier projects, characters often looked different from scene to scene due to inconsistent AI outputs. By reusing a controlled set of prompts and maintaining the same visual references, the results this semester were more stable and consistent.
 
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Design%20Research/Kunti_Karna_Droncharya.png?raw=true)
+
+</div>
+
 The approach also improved the backgrounds used in the production. Compared to previous iterations, the visuals this time showed fewer rendering issues and felt more cohesive. Most of this came from adjusting prompt phrasing and selecting outputs that matched a defined visual style.
 
 Rather than using AI freely, the process this semester focused on narrowing control—using the tool less for experimentation and more as a support to maintain design continuity. This helped reduce variation and made the assets easier to integrate into the final performance.

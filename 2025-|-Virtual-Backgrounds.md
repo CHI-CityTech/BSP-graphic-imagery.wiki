@@ -1,7 +1,9 @@
 
 Background Archive: https://drive.google.com/drive/u/1/folders/1UhG4TP0GG4qqV0njPhHWcRm3oKod-fG-
 
-This semester, we are building upon the framework established last semester, refining and enhancing it to create a more immersive experience for our production. Our goal is to develop a space that fully draws the audience into the world we are crafting, making the production feel more engaging and lifelike. By improving the structure and integrating more dynamic elements, we aim to deepen the sense of immersion and connection between the audience and the story being told.
+This semester, we’ve been building on the work we started last year, taking what worked and pushing it further to create a more immersive experience for the audience. The goal has been to make the world of the story feel more real and connected, not just through the puppets themselves but through the space they move in. We focused on improving structure and adding more dynamic visual elements to bring scenes to life. A big part of that was using technology—specifically AI tools and editing software—to help us create consistent, animated backgrounds that feel like part of the same world. It’s still a hands-on process, but these tools have helped us shape a more complete and engaging environment for the story to unfold in.
+
+
 
 
 ## Tools Included in this process
@@ -15,13 +17,6 @@ https://vmake.ai/video-watermark-remover/upload (Background Remover)
 
 
 
-
-
-
-
-
-
-Technology continues to shape how we bring stories to life on stage. This semester, our goal was to build consistent, immersive animated backgrounds using a structured combination of AI tools and post-production editing.
 
 ## 1. Enhancing Visual Consistency with Scenario AI
 

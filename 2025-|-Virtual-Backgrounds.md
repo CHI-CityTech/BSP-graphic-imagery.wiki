@@ -77,6 +77,12 @@ After selecting final images, Pika Labs was used to convert still images into sh
 
 ## 3. Removing Logos for Cleaner Presentation
 
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Video_Watermark%20Remover.png?raw=true)
+
+</div>
+
 A major obstacle in using Pika Labs was the inclusion of their default logo watermark on every generated clip. To fix this, we used Remove Logo AI to clean up the animations. Although the tool only allowed five-second previews under the free plan, it was sufficient for our purposes since most of our background loops were short. This simple fix made a big difference in visual polish.
 
 ## 4. Editing and Looping in Adobe Premiere Pro

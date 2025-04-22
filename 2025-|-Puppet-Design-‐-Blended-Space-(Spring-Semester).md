@@ -12,11 +12,17 @@ We reused specific prompts and worked within a fixed style to keep characters vi
 
 ## Bringing Characters to Life: From Script to Visual Storytelling
 
-Designing puppets requires extensive planning and refinement, just as every character in our production begins with a well-crafted script. Last semester, our focus was on developing concept art, but due to time constraints, we were unable to fully refine our puppets’ designs or properly test how they would appear on screen. Despite these challenges, we successfully brought our performance to the live stage.
+Before designing the characters for this semester, we spent time revisiting and refining some of the puppets we built last year. One of the key examples was the archer puppet. The original concept for this character came from one of my own drawings, but due to time constraints, we weren’t able to convert it into a full puppet in time. As a result, the version used in our first show had limited mobility and didn’t perform the way it was intended to.
 
-This year, we are expanding our efforts—not only ensuring that our puppets look visually compelling both on screen and off but also improving their quality and construction. By refining their design, movement, and overall presentation, we aim to create puppets that enhance the storytelling experience and build a stronger connection with the audience.
+Over time, I’ve learned that AI has its limits when it comes to character design—especially in something as hands-on as shadow puppetry. While AI can help fill in details or generate references, the process of turning an image into a working puppet still depends on human effort. Every step—from adjusting the proportions to making sure the joints move correctly—requires a person behind the scenes guiding the design.
 
-At the same time, the script, written by our head scriptwriter, Tshari, continues to shape the foundation of our production. This year’s story follows Kunti and Karna on their journey to become archers, while also offering glimpses into the princess’s perspective. Along the way, new characters are being introduced, some of whom may appear on screen, while others may be reserved for future episodes. With both the visual and narrative elements evolving, our production continues to grow, exploring new ways to bring our characters to life.
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/Droncharya_Puppet%20Conversion%20Chart.png?raw=true)
+
+</div>
+
+The figure above shows a comparison between the original puppet concept and its updated version after being processed through an AI model and refined by hand.
 
 
 ## Creating Our Virtual Puppets

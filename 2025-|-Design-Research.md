@@ -17,7 +17,7 @@ Character development proved to be one of the more challenging aspects. AI-gener
 
 </div>
 
-**Generative Characters: ** Built from a core design that could adapt to dynamic storytelling needs, while still maintaining recognizable traits.
+**Generative Characters:** Built from a core design that could adapt to dynamic storytelling needs, while still maintaining recognizable traits.
 
 Additionally, AI-assisted design was crucial during the fabrication phase of our shadow puppets. Starting from hand-drawn or AI-refined sketches, we used chipboard—a versatile material—for most humanoid puppets due to its flexibility and stage performance reliability. We also experimented with acrylic, but due to its weight and fragility, we limited its use. Improvements in laser-cutting accuracy and design templating helped reduce the risk of wardrobe malfunctions that had occurred in previous performances.
 

@@ -15,8 +15,15 @@ https://vmake.ai/video-watermark-remover/upload (Background Remover)
 
 
 
-## Enhancing Visual Consistency with Scenario AI
 
+
+
+
+
+
+Technology continues to shape how we bring stories to life on stage. This semester, our goal was to build consistent, immersive animated backgrounds using a structured combination of AI tools and post-production editing.
+
+## 1. Enhancing Visual Consistency with Scenario AI
 
 For the animated backgrounds, Scenario AI was used to refine and develop the world designs needed for our production. Scenario is an invaluable tool due to its ability to maintain artistic consistency. Unlike ChatGPT, which relies heavily on algorithms to generate backgrounds, Scenario specializes in creating artwork that not only responds to prompts but also adheres to a specific art style. This ensures that all generated pieces blend seamlessly, maintaining a cohesive visual identity within the same genre.
 
@@ -61,6 +68,31 @@ For the animated backgrounds, Scenario AI was used to refine and develop the wor
 ![]()
 
 </div>
+
+## 2. Animating with Pika Labs
+
+After selecting final images, Pika Labs was used to convert still images into short animated video clips. Through text prompts, we could control exactly what elements moved—such as tree branches or flowing water—allowing for selective animation that didn’t overwhelm the composition. Prompts were duplicated to generate multiple variations of each scene, giving us flexibility to choose the version that fit best.
+
+## 3. Removing Logos for Cleaner Presentation
+
+A major obstacle in using Pika Labs was the inclusion of their default logo watermark on every generated clip. To fix this, we used Remove Logo AI to clean up the animations. Although the tool only allowed five-second previews under the free plan, it was sufficient for our purposes since most of our background loops were short. This simple fix made a big difference in visual polish.
+
+## 4. Editing and Looping in Adobe Premiere Pro
+
+The final animation clips were brought into Adobe Premiere Pro for editing. One issue we faced in previous semesters was glitchy looping, where frames would visibly jump or reset. To solve this, we carefully trimmed each clip just before those glitches occurred and prioritized backgrounds with limited but purposeful movement. This helped the loops run more smoothly and naturally.
+
+## 5. Clean Transitions Between Loops
+
+To reduce the visibility of cuts, we applied clean transition techniques—like cross-dissolves and opacity fades—at loop points. These transitions softened the visual jump, making the repeat cycles feel less noticeable to the audience.
+
+## 6. Layering with Overlays
+
+To add depth, we blended the AI-generated backgrounds with stock video overlays sourced from free video libraries. These overlays introduced real-world textures, like smoke, mist, or subtle lighting shifts, which helped the animated backgrounds feel more dynamic and immersive—giving puppets a more grounded space to move within.
+
+## 7. Extended Duration for Better Flow
+
+This semester, we extended background clip durations to five minutes, which allowed for longer, uninterrupted scenes before a loop was necessary. This gave performers more flexibility and helped maintain immersion during live sequences without having to worry about frequent restarts.
+
 
 
 

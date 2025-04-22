@@ -158,6 +158,13 @@ At the time of this report, the **Dragon puppet** remains in development and req
 
 ## Acrylic Dragon Puppet – Seesha, the Ancient Serpent
 
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/fabrication/Dragon%20Puppet%20_%20Heads%20Attached.jpg?raw=true)
+
+</div>
+
+
 The puppet designed for Seesha, the ancient serpent character, began as a laser-cut chipboard base. As the build progressed and spring mechanisms were added for movement, it quickly became clear that the structure needed reinforcement. Acrylic sheets were introduced to strengthen the form, and this change opened up creative possibilities for working with color and light.
 
 During testing, I started applying theatrical lighting gels to the acrylic panels, allowing light to shine through the puppet and add layers of vibrant color. The idea was to give Seesha a luminous, otherworldly presence — something that would work well both on stage and on screen. The effect suited the character’s mythic, dreamlike role in the story.

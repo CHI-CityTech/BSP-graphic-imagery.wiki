@@ -1,0 +1,18 @@
+## Undergraduate Research 2025:
+
+
+## Blending AI Art with Human Creativity – Undergraduate Research Reflection:
+
+https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Design-Research
+
+## Puppet Design ‐ Blended Space (Spring Semester)
+
+https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Puppet-Design-%E2%80%90-Blended-Space-(Spring-Semester)
+
+## Puppet Fabrication (Spring Semester)
+
+https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Puppet-Fabrication-(Spring-Semester)
+
+## Virtual Backgrounds
+
+https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Virtual-Backgrounds

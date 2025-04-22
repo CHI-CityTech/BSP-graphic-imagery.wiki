@@ -81,9 +81,22 @@ A major obstacle in using Pika Labs was the inclusion of their default logo wate
 
 ## 4. Editing and Looping in Adobe Premiere Pro
 
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Video_Adobe%20Project.png?raw=true)
+
+</div>
+
 The final animation clips were brought into Adobe Premiere Pro for editing. One issue we faced in previous semesters was glitchy looping, where frames would visibly jump or reset. To solve this, we carefully trimmed each clip just before those glitches occurred and prioritized backgrounds with limited but purposeful movement. This helped the loops run more smoothly and naturally.
 
 ## 5. Clean Transitions Between Loops
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Video_Clean%20Transition.png?raw=true)
+
+</div>
+
 
 To reduce the visibility of cuts, we applied clean transition techniques—like cross-dissolves and opacity fades—at loop points. These transitions softened the visual jump, making the repeat cycles feel less noticeable to the audience.
 

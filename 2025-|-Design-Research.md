@@ -8,12 +8,20 @@ During last year’s research cycle, I focused on how AI-powered image generatio
 
 Character development proved to be one of the more challenging aspects. AI-generated characters often lack visual consistency and coherence, which can disrupt immersion. To address this, I employed two design approaches:
 
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Design%20Research/Screenshot%202024-11-21%20103258.png?raw=true)
+
+</div>
+
+
 **Template Characters:**  Structured with front, side, and back views to ensure consistency throughout various puppet and digital scenes.
 
 
 <div align="center">
 
-![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Kunti_Karna_Tiger.png?raw=true)
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Design%20Research/Kunti_Karna_Tiger.png?raw=true)
 
 </div>
 

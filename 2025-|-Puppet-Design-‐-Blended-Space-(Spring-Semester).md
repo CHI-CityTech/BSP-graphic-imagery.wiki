@@ -29,7 +29,7 @@ _**Fig 1.** The original sketch for this character was drawn in FireAlpaca as a 
 
 _**Fig 2.** The sketch was imported into ChatGPT’s image workflow, where a character sprite was generated based on the original design._
 
-_**Fig 3. **After processing the image through Scenario AI for refinement, we compared several variations. In the end, the original drawing was chosen as the stronger option for puppet conversion. It was passed through a threshold converter to create a solid black silhouette with basic outlines. The final cut and design details—such as the holes used for light and movement—were revised in FireAlpaca to ensure they supported both visual appeal and storytelling on stage._
+_**Fig 3.** After processing the image through Scenario AI for refinement, we compared several variations. In the end, the original drawing was chosen as the stronger option for puppet conversion. It was passed through a threshold converter to create a solid black silhouette with basic outlines. The final cut and design details—such as the holes used for light and movement—were revised in FireAlpaca to ensure they supported both visual appeal and storytelling on stage._
 
 
 

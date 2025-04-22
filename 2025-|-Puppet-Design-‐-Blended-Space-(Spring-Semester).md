@@ -80,7 +80,7 @@ The Kunti puppet remains unchanged from its original design. However, one of its
 
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Pretest%20Puppet%20Templates/Karna%202.0.png?raw=true)
 
-)
+
 
 </div>
 
@@ -90,6 +90,12 @@ Karna 2.0 is an upgraded version of the character from our previous production. 
 This time around, we approached the design with much more care. Starting with the Kunti puppet as a base, we reworked it to create Karna’s new form. The updated design now shares subtle visual traits with Kunti, reinforcing the fact that they’re brothers, while also reflecting Karna’s individual personality and his dream of becoming an archer.
 
 From the refined image cuts to the chipboard shaping and the puppet prototype, every step was given more attention. We reduced the number of cutout holes in the puppet’s body, which helped improve its durability and stage performance. Thanks to these adjustments, Karna 2.0 is more stable, smoother in motion, and far less likely to fall apart during a live show.
+
+### Dronchrya The Master Archer
+
+The Dronacharya puppet was the last character chosen for the refinement process. Because of the rushed schedule last semester, there wasn’t much time to fully develop the puppet before the show. Toward the final stages, some of the limbs started to fall apart, and parts of the puppet had limited mobility during the performance.
+
+This year, more time and care were put into the production process. Dronacharya’s design was first refined using ChatGPT, then brought into FireAlpaca for final adjustments—transforming the AI-generated image into a working puppet layout. The hole placements were planned in advance to avoid weakening key parts of the structure. By being more intentional with the design, we were able to keep the visual storytelling strong without compromising the puppet’s durability on stage.
 
 ### Anna Seesha The Ancient Dragon
 

@@ -22,20 +22,15 @@ https://vmake.ai/video-watermark-remover/upload (Background Remover)
 
 For the animated backgrounds, Scenario AI was used to refine and develop the world designs needed for our production. Scenario is an invaluable tool due to its ability to maintain artistic consistency. Unlike ChatGPT, which relies heavily on algorithms to generate backgrounds, Scenario specializes in creating artwork that not only responds to prompts but also adheres to a specific art style. This ensures that all generated pieces blend seamlessly, maintaining a cohesive visual identity within the same genre.
 
-
-
 <div align="center">
 
-![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Castle%20Day.png?raw=true)
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Forest.png?raw=true)
 
 </div>
 
-
 <div align="center">
 
-![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Castle%20Night.png?raw=true)
 
-</div>
 
 
 <div align="center">
@@ -52,15 +47,27 @@ For the animated backgrounds, Scenario AI was used to refine and develop the wor
 </div>
 
 
-<div align="center">
 
-![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Forest.png?raw=true)
+![]()
 
 </div>
 
+## 1.1 Adapting Visual Assets for Scene Versatility
+
+Removing backgrounds and applying color corrections also played an important role in making the scenes more versatile—especially when switching between day and night settings. Some of the generated scenes ended up looking the opposite of what we originally intended, like a night scene appearing too bright or a daytime scene feeling too dark. But with these editing tools, we were able to adjust and correct them without starting over, which helped us keep the visual style consistent while still using the same assets across different times of day.
+
+
+
 <div align="center">
 
-![]()
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Castle%20Day.png?raw=true)
+
+</div>
+
+
+<div align="center">
+
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/2025%20Spring/Virtual%20Backgrounds%20Spring%202025/Castle%20Night.png?raw=true)
 
 </div>
 

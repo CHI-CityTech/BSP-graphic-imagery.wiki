@@ -5,6 +5,10 @@ Welcome to the BSP Graphic Imagery Archive, where visual storytelling is shaped 
 
 # Spring 2025 Wiki Contents:
 
+## Textiles
+
+https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles
+
 ## Undergraduate Research 2025:
 
 

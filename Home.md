@@ -25,6 +25,6 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Puppet
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Virtual-Backgrounds
 
 
-# Fall 2024 (World Building Through Collaboration With Artificial Intelligence):
+# Fall 2024:
 
 https://github.com/SCMcoding/World-Of-Kathantra/wiki

@@ -11,6 +11,9 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles
 
 ## Undergraduate Research 2025:
 
+## Research Poster:
+
+https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-POSTER
 
 ## Blending AI Art with Human Creativity – Undergraduate Research Reflection:
 

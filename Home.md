@@ -20,6 +20,8 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-POSTER
 
 ## Blending AI Art with Human Creativity – Undergraduate Research Reflection:
 
+An overview of research combining AI-generated visuals with interactive storytelling, exploring how traditional shadow puppetry can evolve through modern design tools and game development platforms.
+
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Design-Research
 
 ## Puppet Design ‐ Blended Space (Spring Semester)

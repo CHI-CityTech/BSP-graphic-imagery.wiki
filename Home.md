@@ -9,7 +9,9 @@
 Welcome to the BSP Graphic Imagery Archive, where visual storytelling is shaped through a blend of traditional and digital art forms. This collection features work from a collaborative team with backgrounds in illustration, textiles, puppet design, AI-generated imagery, and digital editing. From handcrafted textures to animated backdrops, each visual element plays a role in building the world of our production.
 
 <div align="center">
+
 # Spring 2025:
+
 </div>
 
 This section is an archive of research from the Spring 2025 semester. It looks into how traditional storytelling, like Wayang Kulit, can be reimagined using modern tools and styles. We experimented with combining fabric textures to create more immersive backgrounds, and explored how AI-generated images could be refined through prompt engineering and video editing. These pieces—crafted, edited, and assembled—reflect our process of merging old and new to bring the visual world of our production to life.

@@ -29,6 +29,8 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles
 
 </div>
 
+The following section explores the integration of AI art and prompt engineering into modern storytelling, breathing new life into the tradition of Wayang Kulit through AI-generated videos and imagery.
+
 ## Research Poster:
 
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-POSTER

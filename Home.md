@@ -37,4 +37,10 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Virtua
 
 # Fall 2024:
 
+The following section documents an experiment conducted by Samuel Cheung, focused on exploring consistency in AI-generated imagery. This research took place prior to the update that enabled ChatGPT to generate consistent images, so extensive prompt engineering was required.
+
+The goal was to develop a Twine-based game using AI tools such as Scenario and ChatGPT to create visually consistent sprites. In addition to the visual assets, this project also involved collaborating with AI to write a side story that expands upon Act 1 of our shadow puppet show. Since this research was completed before our second script was written, the narrative presented here serves as a spin-off set between Episode 1 and Episode 2.
+
+_**@ All content in this section is the intellectual property of Samuel Cheung.**_
+
 https://github.com/SCMcoding/World-Of-Kathantra/wiki

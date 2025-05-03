@@ -1,9 +1,9 @@
 
-<div align="center">
+
 
 #  BSP‐GRAPHIC IMAGERY WIKI
 
-</center>
+
 
 
 Welcome to the BSP Graphic Imagery Archive, where visual storytelling is shaped through a blend of traditional and digital art forms. This collection features work from a collaborative team with backgrounds in illustration, textiles, puppet design, AI-generated imagery, and digital editing. From handcrafted textures to animated backdrops, each visual element plays a role in building the world of our production.
@@ -21,8 +21,11 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles
 
 
 
+<div align="center">
+
 ## Undergraduate Research 2025:
 
+</div>
 
 ## Research Poster:
 
@@ -51,6 +54,7 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Puppet
 Collaborating with AI technology and modern video editing techniques using Adobe Premiere Pro to create immersive backgrounds.
 
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Virtual-Backgrounds
+
 
 <div align="center">
 

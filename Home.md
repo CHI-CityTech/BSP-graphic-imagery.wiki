@@ -21,7 +21,8 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles
 
 <div align="center">
 
-
+<br>
+<br>
 
 ## Undergraduate Research 2025:
 

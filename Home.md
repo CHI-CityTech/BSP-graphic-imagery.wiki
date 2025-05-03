@@ -5,6 +5,9 @@ Welcome to the BSP Graphic Imagery Archive, where visual storytelling is shaped 
 
 # Spring 2025 Wiki Contents:
 
+This section is an archive of research from the Spring 2025 semester. It looks into how traditional storytelling, like Wayang Kulit, can be reimagined using modern tools and styles. We experimented with combining fabric textures to create more immersive backgrounds, and explored how AI-generated images could be refined through prompt engineering and video editing. These pieces—crafted, edited, and assembled—reflect our process of merging old and new to bring the visual world of our production to life.
+
+
 ## Textiles
 
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles

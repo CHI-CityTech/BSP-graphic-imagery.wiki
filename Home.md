@@ -24,13 +24,19 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Design
 
 ## Puppet Design ‐ Blended Space (Spring Semester)
 
+An overview of how we design our puppets and test them in a virtual space before bringing them to life through fabrication.
+
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Puppet-Design-%E2%80%90-Blended-Space-(Spring-Semester)
 
 ## Puppet Fabrication (Spring Semester)
 
+Bringing our puppets from the virtual space into the physical world.
+
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Puppet-Fabrication-(Spring-Semester)
 
 ## Virtual Backgrounds
+
+Collaborating with AI technology and modern video editing techniques using Adobe Premiere Pro to create immersive backgrounds.
 
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Virtual-Backgrounds
 

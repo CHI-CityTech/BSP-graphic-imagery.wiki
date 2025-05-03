@@ -19,9 +19,9 @@ This section is an archive of research from the Spring 2025 semester. It looks i
 
 https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles
 
-
-
 <div align="center">
+
+
 
 ## Undergraduate Research 2025:
 

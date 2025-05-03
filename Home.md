@@ -25,8 +25,7 @@ https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles
 <br>
 <br>
 
-## Undergraduate Research 2025 | Blending Traditional Storytelling With Modern Technology 
-:
+## Undergraduate Research 2025 | Blending Traditional Storytelling With Modern Technology:
 
 </div>
 

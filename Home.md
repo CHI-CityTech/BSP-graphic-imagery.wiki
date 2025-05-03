@@ -43,4 +43,10 @@ The goal was to develop a Twine-based game using AI tools such as Scenario and C
 
 _**@ All content in this section is the intellectual property of Samuel Cheung.**_
 
+## World-Of-Kathantra
+
 https://github.com/SCMcoding/World-Of-Kathantra/wiki
+
+## AI Collaboration Documentation
+
+https://github.com/SCMcoding/World-Of-Kathantra/wiki/AI-Collaboration-Documentation

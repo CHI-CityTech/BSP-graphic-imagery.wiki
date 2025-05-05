@@ -15,8 +15,8 @@
 - [Creating Virtual Backgrounds / AI Collaboration](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Virtual-Backgrounds)
 
 ## **2024 Fall Production Archives**
-
-**Narrative Threads: Merging AI with Interactive Game Worlds**
+  
+**Narrative Threads: Merging AI with Interactive Game Worlds @ All content in this section is the intellectual property of Samuel Cheung.**
 
 - [World Of Kathantra](https://github.com/SCMcoding/World-Of-Kathantra/wiki)
 

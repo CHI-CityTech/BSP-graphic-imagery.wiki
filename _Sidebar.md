@@ -16,7 +16,9 @@
 
 ## **2024 Fall Production Archives**
   
-**Narrative Threads: Merging AI with Interactive Game Worlds @ All content in this section is the intellectual property of Samuel Cheung.**
+**Narrative Threads: Merging AI with Interactive Game Worlds 
+
+@ All content in this section is the intellectual property of Samuel Cheung.**
 
 - [World Of Kathantra](https://github.com/SCMcoding/World-Of-Kathantra/wiki)
 

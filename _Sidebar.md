@@ -19,5 +19,6 @@
 **Narrative Threads: Merging AI with Interactive Game Worlds**
 
 -[World Of Kathantra](https://github.com/SCMcoding/World-Of-Kathantra/wiki)
+
 -[AI Collaboration Documentation](https://github.com/SCMcoding/World-Of-Kathantra/wiki/AI-Collaboration-Documentation)
  

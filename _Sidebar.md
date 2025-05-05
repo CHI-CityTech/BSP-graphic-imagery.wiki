@@ -1,6 +1,6 @@
 [Home](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki)
 
-## **Undergrad Spring Research: Blending Traditional Storytelling With Modern Technology / Spring 2025**
+**Undergrad Spring Research: Blending Traditional Storytelling With Modern Technology / Spring 2025**
 
 - [Undergrad Poster](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-POSTER)
 

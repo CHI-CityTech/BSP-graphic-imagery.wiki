@@ -1,6 +1,6 @@
 [Home](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki)
 
-** 2025 Spring Production Archives **
+## **2025 Spring Production Archives**
 
 **Undergrad Spring Research: Blending Traditional Storytelling With Modern Technology / Spring 2025**
 

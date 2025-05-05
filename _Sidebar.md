@@ -2,6 +2,8 @@
 
 ## **2025 Spring Production Archives**
 
+- [Textiles](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Textiles)
+
 **Blending Traditional Storytelling With Modern Technology / Spring 2025**
 
 - [Blending AI Art with Human Creativity – Undergraduate Research Reflection](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Design-Research)

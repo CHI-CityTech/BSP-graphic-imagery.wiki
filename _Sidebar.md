@@ -22,7 +22,7 @@
 
 - [World Of Kathantra Wiki](https://github.com/SCMcoding/World-Of-Kathantra/wiki)
 
-- [World Of Kathantra Game](https://eriol-earthart.itch.io/world-of-kathanra)
+- [PLAY THE GAME ->](https://eriol-earthart.itch.io/world-of-kathanra)
 
 - [AI Collaboration Documentation](https://github.com/SCMcoding/World-Of-Kathantra/wiki/AI-Collaboration-Documentation)
  

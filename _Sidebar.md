@@ -26,7 +26,7 @@
 
 - [AI Collaboration Documentation](https://github.com/SCMcoding/World-Of-Kathantra/wiki/AI-Collaboration-Documentation)
  
-## **2024 Spring Production Archives**
+## **2024 Spring Production Archives (Project Genesis)**
 
 - [Open Lab Puppet Design](https://openlab.citytech.cuny.edu/wayang2024/images/)
 

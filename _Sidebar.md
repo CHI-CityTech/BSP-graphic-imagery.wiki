@@ -20,6 +20,8 @@
   
 **Narrative Threads: Merging AI with Interactive Game Worlds**
 
+- [From Concept to Reality: Crafting Consistent Worlds in a Blended Environment](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2024-%7C-Fall-%7C-From-Concept-to-Reality:-Crafting-Consistent-Worlds-in-a-Blended-Environment)
+
 - [World Of Kathantra Wiki](https://github.com/SCMcoding/World-Of-Kathantra/wiki)
 
 - [PLAY THE GAME ->](https://eriol-earthart.itch.io/world-of-kathanra)

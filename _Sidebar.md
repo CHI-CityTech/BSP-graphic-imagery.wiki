@@ -16,6 +16,8 @@
 
 - [Creating Virtual Backgrounds / AI Collaboration](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/UGR-%7C-2025-%7C-Virtual-Backgrounds)
 
+- [Archival Gallery Spring 2024](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-SPRING-GALLERY)
+
 ## **2024 Fall Production Archives**
   
 - [From Concept to Reality: Crafting Consistent Worlds in a Blended Environment](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2024-%7C-Fall-%7C-From-Concept-to-Reality:-Crafting-Consistent-Worlds-in-a-Blended-Environment)

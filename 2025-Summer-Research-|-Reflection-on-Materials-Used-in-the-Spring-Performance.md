@@ -12,7 +12,7 @@ Chipboard was chosen for initial prototypes due to its ready availability within
 
 ### Advantages:
 
-* Abundant Supply: Our department maintains a large stock of chipboard, ensuring that prototype iterations could proceed without material shortages.
+* Abundant Supply: Our department maintains a large stock of chipboard, ensuring that prototype iterations could proceed without material shortages. (ITS FREE!!!)
 
 * Ease of Laser Cutting: Chipboard cuts cleanly and quickly on our existing laser cutter, enabling efficient fabrication of complex silhouettes and basic structural components.
 

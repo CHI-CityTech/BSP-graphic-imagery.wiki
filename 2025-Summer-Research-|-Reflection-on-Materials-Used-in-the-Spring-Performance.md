@@ -32,34 +32,28 @@ Chipboard was chosen for initial prototypes due to its ready availability within
 
 Acrylic Prototypes:
 
-Overview
+## Overview:
+
 After identifying chipboard’s limitations, we transitioned to acrylic for subsequent prototypes. Acrylic offers greater rigidity and the potential for color integration via backlighting or translucent gels. The material’s properties support more complex designs and attachments for mechanical articulation.
 
-Advantages
-Support for Complex Designs
-Acrylic’s rigidity allows for intricate cutouts—especially decorative patterns that chipboard could not reliably sustain.
+## Advantages:
 
-Color Enhancement
-By applying translucent gels behind cutouts, acrylic puppets can cast colored projections onto the screen, enhancing visual storytelling.
+* Support for Complex Designs: Acrylic’s rigidity allows for intricate cutouts—especially decorative patterns that chipboard could not reliably sustain.
 
-Reinforced Structural Backing
-Thicker or layered acrylic sheets can accommodate mechanical joints and mounting points for automated movement systems, reducing the risk of breakage under stress.
+* Color Enhancement: By applying translucent gels behind cutouts, acrylic puppets can cast colored projections onto the screen, enhancing visual storytelling.
 
-Compatibility with Laser Cutting
-Provided the correct thickness is selected (commonly 2 mm to 3 mm), acrylic cuts cleanly on our laser cutter. Using the architecture-grade cutter ensures adequate ventilation, as acrylic emits an unpleasant odor when cut.
+* Reinforced Structural Backing: Thicker or layered acrylic sheets can accommodate mechanical joints and mounting points for automated movement systems, reducing the risk of breakage under stress.
 
-Mechanical Integration
-The material’s strength allows secure attachment of rods, hinges, and servo mounts for future puppet automation.
+* Compatibility with Laser Cutting: Provided the correct thickness is selected (commonly 2 mm to 3 mm), acrylic cuts cleanly on our laser cutter. Using the architecture-grade cutter ensures adequate ventilation, as acrylic emits an unpleasant odor when cut.
 
-Disadvantages
-Increased Weight
-Acrylic is considerably heavier than chipboard, making larger puppets cumbersome to manipulate and transport. This limits its practicality for full‐scale or frequently used puppets.
+* Mechanical Integration: The material’s strength allows secure attachment of rods, hinges, and servo mounts for future puppet automation.
 
-Brittleness under High-Stress Conditions
-While more durable than chipboard, acrylic can crack or shatter if subjected to excessive bending or impact—particularly at thin cross‐sections or detailed filigree.
+## Disadvantages
 
-Unsuitability for Extended Screen Time
-For characters that appear briefly or in smaller formats, acrylic is acceptable. However, long-duration on-screen performances may fatigue puppeteers due to increased weight and handling difficulty.
+* Increased Weight: Acrylic is considerably heavier than chipboard, making larger puppets cumbersome to manipulate and transport. This limits its practicality for full‐scale or frequently used puppets.
 
-Dependency on Secondary Materials
-To exhibit decorative holes effectively, acrylic prototypes often require a chipboard or paper backing to create contrast. This adds an extra fabrication step and can reintroduce some fragility from the chipboard layer.
+* Brittleness under High-Stress Conditions: While more durable than chipboard, acrylic can crack or shatter if subjected to excessive bending or impact—particularly at thin cross‐sections or detailed filigree.
+
+* Unsuitability for Extended Screen Time: For characters that appear briefly or in smaller formats, acrylic is acceptable. However, long-duration on-screen performances may fatigue puppeteers due to increased weight and handling difficulty.
+
+* Dependency on Secondary Materials: To exhibit decorative holes effectively, acrylic prototypes often require a chipboard or paper backing to create contrast. This adds an extra fabrication step and can reintroduce some fragility from the chipboard layer.

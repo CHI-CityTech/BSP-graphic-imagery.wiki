@@ -2,7 +2,7 @@ Reflection on Previous Prototypes
 
 ## Background
 
-In our department’s quest to develop durable and visually engaging Wayang-style puppets, we experimented with two primary prototype materials: chipboard and acrylic. Each material was selected based on availability and perceived advantages for laser cutting and detailed design. The following sections present a structured evaluation of these prototypes, using a format suitable for a GitHub wiki page.
+In our department’s quest to develop durable and visually engaging Wayang-style puppets, we experimented with two primary prototype materials: chipboard and acrylic. Each material was selected based on availability and perceived advantages for laser cutting and detailed design. 
 
 ## Chipboard Prototypes
 

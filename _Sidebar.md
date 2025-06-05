@@ -1,6 +1,6 @@
 # [Home](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki)
 
-## **Materials**
+## **Summer 2025 Materials Research**
 
 ## **2025 Spring Production Archives**
 

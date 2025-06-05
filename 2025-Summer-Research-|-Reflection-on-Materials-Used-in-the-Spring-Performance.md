@@ -30,13 +30,13 @@ Chipboard was chosen for initial prototypes due to its ready availability within
 
 * Material Fatigue and Bending: Under routine handling, chipboard warped or bent, rendering puppets extra fragile and requiring careful storage and transport.
 
-Acrylic Prototypes:
+## Acrylic Prototypes:
 
-## Overview:
+### Overview:
 
 After identifying chipboard’s limitations, we transitioned to acrylic for subsequent prototypes. Acrylic offers greater rigidity and the potential for color integration via backlighting or translucent gels. The material’s properties support more complex designs and attachments for mechanical articulation.
 
-## Advantages:
+### Advantages:
 
 * Support for Complex Designs: Acrylic’s rigidity allows for intricate cutouts—especially decorative patterns that chipboard could not reliably sustain.
 
@@ -48,7 +48,7 @@ After identifying chipboard’s limitations, we transitioned to acrylic for subs
 
 * Mechanical Integration: The material’s strength allows secure attachment of rods, hinges, and servo mounts for future puppet automation.
 
-## Disadvantages
+### Disadvantages
 
 * Increased Weight: Acrylic is considerably heavier than chipboard, making larger puppets cumbersome to manipulate and transport. This limits its practicality for full‐scale or frequently used puppets.
 

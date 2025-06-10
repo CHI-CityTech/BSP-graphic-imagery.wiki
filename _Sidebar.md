@@ -16,7 +16,7 @@
 
 **Rigging The Serpent**
 
--[Rigging The Serpent](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Rigging-The-Serpent)
+- [Rigging The Serpent](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/2025-%7C-Rigging-The-Serpent)
 
 **Blending Traditional Storytelling With Modern Technology / Spring 2025**
 

@@ -7,6 +7,17 @@ In our department’s quest to develop durable and visually engaging Wayang-styl
 
 # Leather Material Options with Prices
 
+# Quick Comparison Table
+
+| Material Type              | Avg. Price                         | Notes                                                  |
+|-----------------------------|------------------------------------|--------------------------------------------------------|
+| **Bonded Leather**          | ~$3–$6 / sq. ft.                  | Budget-friendly, not as durable as natural hide.       |
+| **Economy/Craft-Grade**     | ~$20–$30 small pieces / ~$70 large | Affordable real leather; variable quality.             |
+| **Vegetable-Tanned Leather**| ~$6–$11 / sq. ft.                 | Durable, stiff, holds cut details well.                |
+| **Tooling Leather**         | ~$6.95–$11 / sq. ft.              | Firmer; made for carving/cutting; great for puppets.   |
+| **Synthetic Leather**       | ~$10–$20 per yard (sheet form)    | Uniform, durable, animal-free, good budget option.     |
+
+
 ## 1. Affordable Real Leather Options
 
 ### Bonded Leather — _~$3–$6 USD per sq. ft._  
@@ -50,17 +61,49 @@ In our department’s quest to develop durable and visually engaging Wayang-styl
 - Vinyl and PU sheets often sold in flat panels (~$12–$15 for 12×24 in).  
 
 ---
+# Affordable Leather Paint Options with Prices
 
-# Quick Comparison Table
 
-| Material Type              | Avg. Price                         | Notes                                                  |
-|-----------------------------|------------------------------------|--------------------------------------------------------|
-| **Bonded Leather**          | ~$3–$6 / sq. ft.                  | Budget-friendly, not as durable as natural hide.       |
-| **Economy/Craft-Grade**     | ~$20–$30 small pieces / ~$70 large | Affordable real leather; variable quality.             |
-| **Vegetable-Tanned Leather**| ~$6–$11 / sq. ft.                 | Durable, stiff, holds cut details well.                |
-| **Tooling Leather**         | ~$6.95–$11 / sq. ft.              | Firmer; made for carving/cutting; great for puppets.   |
-| **Synthetic Leather**       | ~$10–$20 per yard (sheet form)    | Uniform, durable, animal-free, good budget option.     |
+| Paint Option                        | Avg. Price              | Size     | Key Notes                                                                 |
+|-------------------------------------|-------------------------|----------|---------------------------------------------------------------------------|
+| **DecoArt SoSoft Fabric Paints**    | ~$3.50–$4               | 2 oz     | Cheapest option; flexible; not leather-specific but works well.           |
+| **Angelus Acrylic Leather Paints**  | ~$4–$5                  | 1 oz     | Purpose-made for leather; wide color range; excellent flexibility.        |
+| **Fiebing’s Acrylic Leather Paints**| ~$6.50–$7               | 2 oz     | Purpose-made for leather; reliable durability; comparable to Angelus.     |
+| **Jacquard Lumiere & Neopaque**     | ~$5.50–$7.50            | 2.25 oz  | Artistic paints; vibrant metallic/pearlescent colors; flexible finish.    |
+| **Tandy Eco-Flo Cova Colors**       | ~$6–$12                 | 2 oz     | Leather-specific; good color range; affordable and easy to use.           |
 
+## Angelus Acrylic Leather Paints — _~$4–$5 USD per 1 oz_  
+- A go-to for many leather crafters.  
+- Relatively inexpensive.  
+- Adheres specifically to leather and remains flexible.  
+- Wide range of colors.  
+- Staple choice for leather projects.  
+
+
+## Fiebing’s Acrylic Leather Paints — _~$6.50–$7 USD per 2 oz_  
+- Another well-known brand in the leatherworking world.  
+- Comparable to Angelus in quality and price.  
+- Offers good flexibility and durability on leather.  
+
+
+## Jacquard Lumiere and Neopaque — _~$5.50–$7.50 USD per 2.25 oz_  
+- Slightly more artistic but still affordable.  
+- Known for vibrant, metallic/pearlescent colors and strong adhesion to leather.  
+- Remains flexible after drying.  
+
+
+## Tandy Leather Eco-Flo Cova Colors — _~$6–$12 USD per 2 oz_  
+- Leather paints sold by Tandy Leather.  
+- Designed specifically for leather projects.  
+- Affordable and easy to use.  
+- Available in a good range of colors.  
+
+
+## DecoArt SoSoft Fabric Paints — _~$3.50–$4 USD per 2 oz_  
+- Technically fabric paints, but effective on leather.  
+- Remain flexible after application.  
+- Often cheaper than dedicated leather paints.  
+- Good budget-friendly alternative.  
 
 
 

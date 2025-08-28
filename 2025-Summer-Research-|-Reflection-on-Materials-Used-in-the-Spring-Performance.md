@@ -148,6 +148,54 @@ When using thin leather (e.g., vegetable-tanned or tooling leather), reinforceme
 - **Use case:** Reinforce puppet spines, arms, or handles with flat brass or aluminum inserts. 
 
 
+# Leather Adhesives (with Pricing)
+
+When reinforcing or joining thin leather, adhesives need to be strong, flexible, and long-lasting. Below is a comparison chart with average pricing, followed by details.
+
+---
+
+## Quick Comparison Table (with Approximate Pricing)
+
+| Adhesive Type                    | Avg. Price              | Bond Strength  | Flexibility | Ease of Use   | Best Use Case                              |
+|----------------------------------|-------------------------|----------------|-------------|--------------|--------------------------------------------|
+| **Fiebing’s Leathercraft Cement**| ~$8–$10 for 4 oz        | Medium–High    | High        | Easy, water-based | General crafts, dries clear, easy cleanup |
+| **Eco-Flo Leather Weld**         | ~$7–$9 for 4 oz         | Medium–High    | High        | Easy, water-based | Thin leather projects, flexible joints    |
+| **Tanner’s Bond Cement**         | ~$6–$8 for 2 oz         | Medium         | High        | Easy, water-based | Entry-level, small crafts                 |
+| **Barge All-Purpose Cement**     | ~$15–$18 for 2 oz tube / ~$25–$30 for 8 oz can | Very High | Very High   | Moderate (needs ventilation) | Strongest, long-term leather bonds        |
+| **Weldwood Contact Cement**      | ~$7–$10 for 8 oz can    | Very High      | High        | Harder (solvent fumes) | Budget heavy-duty bonding                 |
+
+---
+
+## Adhesive Details
+
+### 1. Barge All-Purpose Cement
+- **Price:** ~$15–$18 for 2 oz tube / ~$25–$30 for 8 oz can.  
+- **Notes:** Industry standard among leatherworkers. Extremely strong and flexible once cured.  
+- **Use:** Apply to both surfaces, let it tack up, then press together. Excellent for reinforcement and high-stress joints.  
+
+### 2. Tanner’s Bond Leathercraft Cement
+- **Price:** ~$6–$8 for 2 oz bottle.  
+- **Notes:** Water-based, low fumes, user-friendly.  
+- **Use:** Good for hobby projects and lighter bonding tasks.  
+
+### 3. Fiebing’s Leathercraft Cement
+- **Price:** ~$8–$10 for 4 oz.  
+- **Notes:** Water-based, dries clear, strong yet flexible. Easy cleanup.  
+- **Use:** Great balance of strength and safety for crafts and repairs.  
+
+### 4. Eco-Flo Leather Weld
+- **Price:** ~$7–$9 for 4 oz.  
+- **Notes:** Strong, flexible, water-based cement designed for leather.  
+- **Use:** Perfect for thin leathers, puppet reinforcement, or layered construction.  
+
+### 5. Contact Cement (Weldwood or Similar)
+- **Price:** ~$7–$10 for 8 oz can.  
+- **Notes:** Very strong, cheaper alternative to Barge. More fumes; requires careful handling.  
+- **Use:** Good for heavy-duty, budget-conscious projects.  
+
+
+
+
 _______________________________________________________________________________________________________________________________________________
 
 

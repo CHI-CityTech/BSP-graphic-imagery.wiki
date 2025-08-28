@@ -4,6 +4,40 @@
 
 In our department’s quest to develop durable and visually engaging Wayang-style puppets, we experimented with two primary prototype materials: chipboard and acrylic. Each material was selected based on availability and perceived advantages for laser cutting and detailed design. 
 
+
+## 1. Affordable Real Leather Options
+- **Bonded leather**  
+  - Made from scraps and fibers.  
+  - Much cheaper than full-grain.  
+  - Still sturdy and opaque but may not last as long as hide.  
+
+- **Economy/craft-grade leather**  
+  - Off-cuts or lower-cost pieces.  
+  - Variable quality but good for experimentation.  
+
+## 2. Vegetable-Tanned Leather
+- Tanned with natural tannins from plants.  
+- Stiffer and more durable than softer leathers.  
+- Holds its shape well, comes in thin sheets, and works well for detailed cutting.  
+- A balance of flexibility and rigidity — not too floppy.  
+
+## 3. Tooling Leather
+- A subtype of vegetable-tanned leather.  
+- Firmer and specifically designed for carving/cutting.  
+- Affordable and available in thin cuts.  
+- Excellent for detailed shadow puppet work.  
+
+## 4. Synthetic Leather
+- Cheaper and available in uniform sheets.  
+- Comes in opaque finishes, lightweight, and easy to laser cut.  
+- Reinforced variants prevent floppiness.  
+- Good substitute if cost or animal-free material is important.  
+
+
+
+
+_______________________________________________________________________________________________________________________________________________
+
 ## Chipboard Prototypes
 
 ### Overview:

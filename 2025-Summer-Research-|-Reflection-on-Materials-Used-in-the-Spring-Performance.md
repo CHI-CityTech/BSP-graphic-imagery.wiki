@@ -5,69 +5,61 @@
 In our department’s quest to develop durable and visually engaging Wayang-style puppets, we experimented with two primary prototype materials: chipboard and acrylic. Each material was selected based on availability and perceived advantages for laser cutting and detailed design. 
 
 
+# Leather Material Options with Prices
+
 ## 1. Affordable Real Leather Options
-- **Bonded leather**  
-  - Made from scraps and fibers.  
-  - Much cheaper than full-grain.  
-  - Still sturdy and opaque but may not last as long as hide.  
 
-- **Economy/craft-grade leather**  
-  - Off-cuts or lower-cost pieces.  
-  - Variable quality but good for experimentation.  
+### Bonded Leather — _~$3–$6 USD per sq. ft._  
+- Made from scraps and fibers.  
+- Much cheaper than full-grain.  
+- Still sturdy and opaque but may not last as long as hide.  
+- Good for practice or budget projects.  
 
-## 2. Vegetable-Tanned Leather
+### Economy/Craft-Grade Leather — _~$20–$30 USD per small piece (belly/shoulder)_  
+- Off-cuts or lower-cost pieces.  
+- Variable quality but good for experimentation.  
+- Larger economy shoulders: ~$70 per piece (~10–12 sq. ft.).  
+
+---
+
+## 2. Vegetable-Tanned Leather — _~$6–$11 USD per sq. ft._  
 - Tanned with natural tannins from plants.  
 - Stiffer and more durable than softer leathers.  
 - Holds its shape well, comes in thin sheets, and works well for detailed cutting.  
 - A balance of flexibility and rigidity — not too floppy.  
+- Examples:  
+  - Economy bellies: ~$20 for ~5 sq. ft. (~$4/sq. ft.).  
+  - Premium Hermann Oak: ~$10.86/sq. ft.  
 
-## 3. Tooling Leather
+---
+
+## 3. Tooling Leather — _~$6.95–$11 USD per sq. ft._  
 - A subtype of vegetable-tanned leather.  
 - Firmer and specifically designed for carving/cutting.  
 - Affordable and available in thin cuts.  
 - Excellent for detailed shadow puppet work.  
+- Example: Imported Sepici tooling leather: **$6.95/sq. ft.**  
 
-## 4. Synthetic Leather
+---
+
+## 4. Synthetic Leather — _~$10–$20 USD per yard (sheet form)_  
 - Cheaper and available in uniform sheets.  
 - Comes in opaque finishes, lightweight, and easy to laser cut.  
 - Reinforced variants prevent floppiness.  
 - Good substitute if cost or animal-free material is important.  
+- Vinyl and PU sheets often sold in flat panels (~$12–$15 for 12×24 in).  
 
+---
 
-# Affordable Leather Paint Options with Prices
+# Quick Comparison Table
 
-## Angelus Acrylic Leather Paints — _~$4–$5 USD per 1 oz_  
-- A go-to for many leather crafters.  
-- Relatively inexpensive.  
-- Adheres specifically to leather and remains flexible.  
-- Wide range of colors.  
-- Staple choice for leather projects.  
-
-
-## Fiebing’s Acrylic Leather Paints — _~$6.50–$7 USD per 2 oz_  
-- Another well-known brand in the leatherworking world.  
-- Comparable to Angelus in quality and price.  
-- Offers good flexibility and durability on leather.  
-
-
-## Jacquard Lumiere and Neopaque — _~$5.50–$7.50 USD per 2.25 oz_  
-- Slightly more artistic but still affordable.  
-- Known for vibrant, metallic/pearlescent colors and strong adhesion to leather.  
-- Remains flexible after drying.  
-
-
-## Tandy Leather Eco-Flo Cova Colors — _~$6–$12 USD per 2 oz_  
-- Leather paints sold by Tandy Leather.  
-- Designed specifically for leather projects.  
-- Affordable and easy to use.  
-- Available in a good range of colors.  
-
-
-## DecoArt SoSoft Fabric Paints — _~$3.50–$4 USD per 2 oz_  
-- Technically fabric paints, but effective on leather.  
-- Remain flexible after application.  
-- Often cheaper than dedicated leather paints.  
-- Good budget-friendly alternative. 
+| Material Type              | Avg. Price                         | Notes                                                  |
+|-----------------------------|------------------------------------|--------------------------------------------------------|
+| **Bonded Leather**          | ~$3–$6 / sq. ft.                  | Budget-friendly, not as durable as natural hide.       |
+| **Economy/Craft-Grade**     | ~$20–$30 small pieces / ~$70 large | Affordable real leather; variable quality.             |
+| **Vegetable-Tanned Leather**| ~$6–$11 / sq. ft.                 | Durable, stiff, holds cut details well.                |
+| **Tooling Leather**         | ~$6.95–$11 / sq. ft.              | Firmer; made for carving/cutting; great for puppets.   |
+| **Synthetic Leather**       | ~$10–$20 per yard (sheet form)    | Uniform, durable, animal-free, good budget option.     |
 
 
 

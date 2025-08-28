@@ -2,8 +2,8 @@
 
 ## Overview:
 
-In our department’s quest to develop durable and visually engaging Wayang-style puppets, we experimented with two primary prototype materials: chipboard and acrylic. Each material was selected based on availability and perceived advantages for laser cutting and detailed design. 
 
+# Material Research
 
 # Leather Material Options with Prices
 
@@ -200,6 +200,8 @@ ________________________________________________________________________________
 
 
 # Materials used in the 2025 spring show (Old)
+
+In our department’s quest to develop durable and visually engaging Wayang-style puppets, we experimented with two primary prototype materials: chipboard and acrylic. Each material was selected based on availability and perceived advantages for laser cutting and detailed design. 
 
 ## Chipboard Prototypes
 

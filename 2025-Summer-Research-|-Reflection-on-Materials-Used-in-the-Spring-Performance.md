@@ -34,6 +34,42 @@ In our department’s quest to develop durable and visually engaging Wayang-styl
 - Good substitute if cost or animal-free material is important.  
 
 
+# Affordable Leather Paint Options with Prices
+
+## Angelus Acrylic Leather Paints — _~$4–$5 USD per 1 oz_  
+- A go-to for many leather crafters.  
+- Relatively inexpensive.  
+- Adheres specifically to leather and remains flexible.  
+- Wide range of colors.  
+- Staple choice for leather projects.  
+
+
+## Fiebing’s Acrylic Leather Paints — _~$6.50–$7 USD per 2 oz_  
+- Another well-known brand in the leatherworking world.  
+- Comparable to Angelus in quality and price.  
+- Offers good flexibility and durability on leather.  
+
+
+## Jacquard Lumiere and Neopaque — _~$5.50–$7.50 USD per 2.25 oz_  
+- Slightly more artistic but still affordable.  
+- Known for vibrant, metallic/pearlescent colors and strong adhesion to leather.  
+- Remains flexible after drying.  
+
+
+## Tandy Leather Eco-Flo Cova Colors — _~$6–$12 USD per 2 oz_  
+- Leather paints sold by Tandy Leather.  
+- Designed specifically for leather projects.  
+- Affordable and easy to use.  
+- Available in a good range of colors.  
+
+
+## DecoArt SoSoft Fabric Paints — _~$3.50–$4 USD per 2 oz_  
+- Technically fabric paints, but effective on leather.  
+- Remain flexible after application.  
+- Often cheaper than dedicated leather paints.  
+- Good budget-friendly alternative. 
+
+
 
 
 _______________________________________________________________________________________________________________________________________________

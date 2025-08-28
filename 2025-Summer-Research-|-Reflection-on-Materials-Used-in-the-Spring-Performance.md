@@ -115,10 +115,10 @@ When using thin leather (e.g., vegetable-tanned or tooling leather), reinforceme
 
 | Reinforcement Type              | Avg. Thickness   | Durability    | Ease of Cutting       | Price Estimate            | Best Use Case                                  |
 |--------------------------------|------------------|---------------|------------------------|---------------------------|------------------------------------------------|
-| **Bonded Leather (Salpa)**     | ~0.3–1.0 mm      | High          | Easy (laser/hand cut)  | ~$15.96 for 8 sq ft panel :contentReference[oaicite:1]{index=1} | General backing for structure                 |
+| **Bonded Leather (Salpa)**     | ~0.3–1.0 mm      | High          | Easy (laser/hand cut)  | ~$15.96 for 8 sq ft panel | General backing for structure                 |
 | **Fiberboard / Chipboard**     | ~0.5–1 mm        | Medium        | Easy (hand cut)        | Very Low                 | Rigid backing; archival friendly                |
-| **Plastic (PETG)**             | ~0.5 mm          | Very High     | Moderate (laser cut)   | ~$17.99/sq ft for .02″ 24×48″ :contentReference[oaicite:2]{index=2} | Reinforcing delicate parts                     |
-| **Plastic (Mylar)**            | 2–7 mil (0.05–0.18 mm) | High   | Mod–High (laserable)  | ~$18.55 for 0.005″ × 44″ ×10 ft roll :contentReference[oaicite:3]{index=3} | Lightweight overlay or thin reinforcement       |
+| **Plastic (PETG)**             | ~0.5 mm          | Very High     | Moderate (laser cut)   | ~$17.99/sq ft for .02″ 24×48″ {index=2} | Reinforcing delicate parts                     |
+| **Plastic (Mylar)**            | 2–7 mil (0.05–0.18 mm) | High   | Mod–High (laserable)  | ~$18.55 for 0.005″ × 44″ ×10 ft roll | Lightweight overlay or thin reinforcement       |
 | **Canvas / Linen Backing**     | <0.5 mm          | Medium        | Easy (fabric cut)      | Low                      | Helps prevent tearing at joints                 |
 | **Metal Strips (Brass/Alum.)** | ~0.2–0.5 mm      | Very High     | Difficult (tools req.) | Medium–High              | Spine or limb reinforcement for rigidity        |
 

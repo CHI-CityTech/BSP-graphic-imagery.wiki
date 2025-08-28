@@ -105,6 +105,47 @@ In our department’s quest to develop durable and visually engaging Wayang-styl
 - Often cheaper than dedicated leather paints.  
 - Good budget-friendly alternative.  
 
+# Reinforcement Options for Thin Leather Puppets (with Pricing)
+
+When using thin leather (e.g., vegetable-tanned or tooling leather), reinforcements help maintain durability, shape, and flexibility. Below is a comparison chart, followed by specifics.
+
+---
+
+## Quick Comparison Table (with Approximate Pricing)
+
+| Reinforcement Type              | Avg. Thickness   | Durability    | Ease of Cutting       | Price Estimate            | Best Use Case                                  |
+|--------------------------------|------------------|---------------|------------------------|---------------------------|------------------------------------------------|
+| **Bonded Leather (Salpa)**     | ~0.3–1.0 mm      | High          | Easy (laser/hand cut)  | ~$15.96 for 8 sq ft panel :contentReference[oaicite:1]{index=1} | General backing for structure                 |
+| **Fiberboard / Chipboard**     | ~0.5–1 mm        | Medium        | Easy (hand cut)        | Very Low                 | Rigid backing; archival friendly                |
+| **Plastic (PETG)**             | ~0.5 mm          | Very High     | Moderate (laser cut)   | ~$17.99/sq ft for .02″ 24×48″ :contentReference[oaicite:2]{index=2} | Reinforcing delicate parts                     |
+| **Plastic (Mylar)**            | 2–7 mil (0.05–0.18 mm) | High   | Mod–High (laserable)  | ~$18.55 for 0.005″ × 44″ ×10 ft roll :contentReference[oaicite:3]{index=3} | Lightweight overlay or thin reinforcement       |
+| **Canvas / Linen Backing**     | <0.5 mm          | Medium        | Easy (fabric cut)      | Low                      | Helps prevent tearing at joints                 |
+| **Metal Strips (Brass/Alum.)** | ~0.2–0.5 mm      | Very High     | Difficult (tools req.) | Medium–High              | Spine or limb reinforcement for rigidity        |
+
+## 1. Bonded Leather Sheets (Salpa, Texon, etc.)
+- **What it is:** Made from leather scraps compressed with resins.  
+- **Why use it:** Thin, stiff, and uniform. Adds structure when laminated behind softer or thinner leather.  
+- **Use case:** Glue a thin bonded leather sheet behind your cutout to keep it rigid without much thickness.  
+
+## 2. Fiberboard / Card Reinforcement (Archival Chipboard)
+- **What it is:** Acid-free archival chipboard or museum board.  
+- **Why use it:** Very thin (0.5–1 mm) but stiff. Works well as backing material.  
+- **Use case:** Sandwich the leather with a fiberboard layer for stiffness while keeping flexibility at joints.  
+
+## 3. Plastic Sheet Reinforcement (Mylar, Polypropylene, PETG)
+- **What it is:** Transparent or opaque thin plastic sheets (0.5–1 mm).  
+- **Why use it:** Extremely durable and resistant to warping.  
+- **Use case:** Glue or rivet thin plastic strips along arms/legs for stability. Works great for delicate parts.  
+
+## 4. Canvas or Linen Backing
+- **What it is:** Thin fabric glued to the back of leather.  
+- **Why use it:** Traditional in crafts like bookbinding. Adds tear resistance without adding much thickness.  
+- **Use case:** Apply with archival PVA glue or hide glue. Keeps mobility sections from splitting.  
+
+## 5. Thin Metal Strips (Brass, Aluminum)
+- **What it is:** Very thin (0.2–0.5 mm) flat strips or foil.  
+- **Why use it:** Adds rigidity without bulk; can bend slightly but won’t snap like chipboard.  
+- **Use case:** Reinforce puppet spines, arms, or handles with flat brass or aluminum inserts. 
 
 
 _______________________________________________________________________________________________________________________________________________

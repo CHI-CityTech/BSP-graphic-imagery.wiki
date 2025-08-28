@@ -1,7 +1,7 @@
 ## Overview:
 
 
-# Material Research
+
 
 # Leather Material Options with Prices
 

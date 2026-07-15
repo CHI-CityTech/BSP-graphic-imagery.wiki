@@ -1,5 +1,8 @@
 # [Home](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki)
 
+
+## **OUR PUPPET COLLECTION**
+
 - [Puppet Archival](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/Puppet-Archival)
 
 

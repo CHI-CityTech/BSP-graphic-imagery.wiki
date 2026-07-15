@@ -15,7 +15,7 @@ The following puppets were designed and created by **Samuel Cheung** and were in
 
 Because chipboard is a relatively fragile material with a limited lifespan, several reinforcement techniques were incorporated into the construction process to improve durability and ensure the puppets could withstand live performances.
 
-For detailed information about each puppet, including design documentation, development history, and performance notes, please refer to the **2025 Puppet Index**.
+For detailed information about each puppet, including design documentation, development history, and performance notes, please refer to the **2025 Spring Production Archives*.
 
 
 _______________________________________________

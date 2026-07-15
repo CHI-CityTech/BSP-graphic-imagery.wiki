@@ -13,7 +13,7 @@ Documentation for each existing puppet will be maintained below, including:
 
 
 
-![]()
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/Younger%20Brother%20&%20Older%20Brother.jpg?raw=true)
 ![]()
 ![]()
 ![]()

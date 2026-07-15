@@ -11,7 +11,7 @@ Documentation for each existing puppet will be maintained below, including:
 
 ## 2025 Puppet Collection
 
-The following puppets were designed and created by **Samuel Cheung** and were initially tested in a virtual environment. Once the designs were finalized, the puppet components were laser-cut from chipboard using the **City Tech Entertainment Technology Lab** laser cutter.
+The following puppets were designed and created by **Samuel Cheung** and were initially tested in a virtual environment. Once the designs were finalized, the puppet components were laser-cut from chipboard. 
 
 Because chipboard is a relatively fragile material with a limited lifespan, several reinforcement techniques were incorporated into the construction process to improve durability and ensure the puppets could withstand live performances.
 

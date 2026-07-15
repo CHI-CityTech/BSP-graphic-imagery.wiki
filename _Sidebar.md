@@ -1,6 +1,6 @@
 # [Home](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki)
 
-- [Puppet Archival]()
+- [Puppet Archival](https://github.com/CHI-CityTech/BSP-graphic-imagery/wiki/Puppet-Archival)
 
 
 ## **Summer 2025 Materials Research | Puppet Design Concepts**

@@ -8,7 +8,14 @@ Documentation for each existing puppet will be maintained below, including:
 - Sample virtual scans of the available documentation
 - Related project resources and references
 
-## Summer Documentation 2026 ##
+
+## 2025 Puppet Collection##
+
+The following puppets were designed and created by **Samuel Cheung** and were initially tested in a virtual environment. Once the designs were finalized, the puppet components were laser-cut from chipboard using the **City Tech Entertainment Technology Lab** laser cutter.
+
+Because chipboard is a relatively fragile material with a limited lifespan, several reinforcement techniques were incorporated into the construction process to improve durability and ensure the puppets could withstand live performances.
+
+For detailed information about each puppet, including design documentation, development history, and performance notes, please refer to the **2025 Puppet Index**.
 
 
 _______________________________________________

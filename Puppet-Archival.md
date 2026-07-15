@@ -12,11 +12,17 @@ Documentation for each existing puppet will be maintained below, including:
 
 
 
+### Older & Younger Brother / Kunti & Karna ###
 
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/Younger%20Brother%20&%20Older%20Brother.jpg?raw=true)
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/Younger%20Brother.jpg?raw=true)
-![]()
-![]()
-![]()
+
+
+### Princess ###
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/PrincessWithoutHead2026.jpg?raw=true)
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/Princess2026.jpg?raw=true)
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/Princess.jpg?raw=true)
+
+
 ![]()
 ![]()

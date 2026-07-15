@@ -32,9 +32,7 @@ _______________________________________________
 
 _______________________________________________
 
-![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/Tiger2026.jpg?raw=true
-)
-
+![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/Droncharya2026.jpg?raw=true)
 
 _______________________________________________
 ![](https://github.com/CHI-CityTech/BSP-graphic-imagery/blob/main/Puppet%20Check%20Summer%202026%20(Physical%20Puppets)/Tiger2026.jpg?raw=true

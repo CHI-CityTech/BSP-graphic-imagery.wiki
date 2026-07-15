@@ -9,7 +9,7 @@ Documentation for each existing puppet will be maintained below, including:
 - Related project resources and references
 
 
-## 2025 Puppet Collection##
+## 2025 Puppet Collection
 
 The following puppets were designed and created by **Samuel Cheung** and were initially tested in a virtual environment. Once the designs were finalized, the puppet components were laser-cut from chipboard using the **City Tech Entertainment Technology Lab** laser cutter.
 

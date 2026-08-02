@@ -9,13 +9,13 @@ Documentation for each existing puppet will be maintained below, including:
 - Related project resources and references
 
 
-## 2025 Puppet Collection (Retired Puppets)
+## 2025 Puppet Collection (Retired Puppets / Props)
 
 The following puppets were designed and created by **Samuel Cheung** and were initially tested in a virtual environment. Once the designs were finalized, the puppet components were laser-cut from chipboard. 
 
-Because chipboard is a relatively fragile material with a limited lifespan, several reinforcement techniques were incorporated into the construction process to improve durability and ensure the puppets could withstand live performances. (The following puppets in this category are officially retired for the upcoming show)
+Because chipboard is a relatively fragile material with a limited lifespan, several reinforcement techniques were incorporated into the construction process to improve durability and ensure the puppets could withstand live performances. (The following puppets in this category are officially retired.)
 
-For detailed information about each puppet, including design documentation, development history, and performance notes, please refer to the **2025 Spring Production Archives*.
+For detailed information about each puppet, including design documentation, development history, and performance notes, please refer to the **2025 Spring Production Archives**.
 
 
 _______________________________________________
